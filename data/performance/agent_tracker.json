@@ -4371,6 +4371,63 @@
         "option_return_pct": 220.7,
         "has_agent_analysis": false
       }
+    },
+    {
+      "timestamp": "2026-11-30T19:39:31.477610",
+      "week": "2026-W48",
+      "agent": "strike_selection",
+      "ticker": "MU",
+      "mechanical_signal": "PUT_intended",
+      "agent_signal": "DROPPED_no_strike",
+      "override": true,
+      "outcome": null,
+      "context": {
+        "reason": "no_strike_in_budget",
+        "details": {
+          "budget_min": 33.83,
+          "budget_max": 10.0,
+          "pre_market_mode": false
+        },
+        "promoted_from_bench": false
+      }
+    },
+    {
+      "timestamp": "2026-11-30T19:39:31.698339",
+      "week": "2026-W48",
+      "agent": "strike_selection",
+      "ticker": "MPC",
+      "mechanical_signal": "PUT_intended",
+      "agent_signal": "DROPPED_no_strike",
+      "override": true,
+      "outcome": null,
+      "context": {
+        "reason": "no_strike_in_budget",
+        "details": {
+          "budget_min": 9.64,
+          "budget_max": 10.0,
+          "pre_market_mode": false
+        },
+        "promoted_from_bench": false
+      }
+    },
+    {
+      "timestamp": "2026-11-30T19:39:31.889435",
+      "week": "2026-W48",
+      "agent": "strike_selection",
+      "ticker": "QQQ",
+      "mechanical_signal": "PUT_intended",
+      "agent_signal": "DROPPED_no_strike",
+      "override": true,
+      "outcome": null,
+      "context": {
+        "reason": "no_strike_in_budget",
+        "details": {
+          "budget_min": 11.86,
+          "budget_max": 10.0,
+          "pre_market_mode": false
+        },
+        "promoted_from_bench": true
+      }
     }
   ],
   "weekly_summaries": []

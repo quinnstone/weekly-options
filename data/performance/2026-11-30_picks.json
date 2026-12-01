@@ -1,0 +1,69 @@
+{
+  "date": "2026-11-30",
+  "picks": [
+    {
+      "ticker": "DIS",
+      "direction": "call",
+      "selected_strike": null,
+      "selected_expiry": null,
+      "estimated_premium": null,
+      "composite_score": 71.9,
+      "direction_confidence": 0.551,
+      "scores": {
+        "momentum": 92.8537233289858,
+        "mean_reversion": 75.0,
+        "regime_bias": 55.0,
+        "trend_persistence": 95.0,
+        "iv_mispricing": 67.0,
+        "flow_conviction": 40.0,
+        "event_risk": 60.0,
+        "liquidity": 50.16608,
+        "strike_efficiency": 75.0,
+        "theta_cost": 37.0
+      }
+    },
+    {
+      "ticker": "DLTR",
+      "direction": "call",
+      "selected_strike": null,
+      "selected_expiry": null,
+      "estimated_premium": null,
+      "composite_score": 66.12,
+      "direction_confidence": 0.494,
+      "scores": {
+        "momentum": 89.67641455309041,
+        "mean_reversion": 50.0,
+        "regime_bias": 55.0,
+        "trend_persistence": 85.0,
+        "iv_mispricing": 75.5,
+        "flow_conviction": 40.0,
+        "event_risk": 63.0,
+        "liquidity": 35.0201,
+        "strike_efficiency": 75.0,
+        "theta_cost": 37.0
+      }
+    },
+    {
+      "ticker": "EEM",
+      "direction": "call",
+      "selected_strike": null,
+      "selected_expiry": null,
+      "estimated_premium": null,
+      "composite_score": 65.38,
+      "direction_confidence": 0.494,
+      "scores": {
+        "momentum": 66.50825079463364,
+        "mean_reversion": 50.0,
+        "regime_bias": 55.0,
+        "trend_persistence": 75.0,
+        "iv_mispricing": 80.9,
+        "flow_conviction": 50.0,
+        "event_risk": 60.0,
+        "liquidity": 50.11588,
+        "strike_efficiency": 75.0,
+        "theta_cost": 37.0
+      }
+    }
+  ],
+  "recorded_at": "2026-11-30T19:39:32.809259"
+}

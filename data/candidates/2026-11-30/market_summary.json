@@ -1,0 +1,312 @@
+{
+  "vix": {
+    "current": 21.959999084472656,
+    "previous_close": 23.809999465942383,
+    "change": -1.85,
+    "change_pct": -7.77,
+    "trend_20d": "Date\n2026-11-03 00:00:00-06:00    20.830000\n2026-11-04 00:00:00-06:00    16.610001\n2026-11-05 00:00:00-06:00    28.180000\n2026-11-06 00:00:00-06:00    25.639999\n2026-11-09 00:00:00-06:00    19.920000\n2026-11-10 00:00:00-06:00    19.459999\n2026-11-11 00:00:00-06:00    17.490000\n2026-11-12 00:00:00-06:00    18.700001\n2026-11-13 00:00:00-06:00    19.299999\n2026-11-16 00:00:00-06:00    22.910000\n2026-11-17 00:00:00-06:00    25.459999\n2026-11-18 00:00:00-06:00    24.559999\n2026-11-19 00:00:00-06:00    28.440001\n2026-11-20 00:00:00-06:00    35.889999\n2026-11-23 00:00:00-06:00    26.620001\n2026-11-24 00:00:00-06:00    26.360001\n2026-11-25 00:00:00-06:00    28.290001\n2026-11-26 00:00:00-06:00    26.799999\n2026-11-27 00:00:00-06:00    23.809999\n2026-11-30 00:00:00-06:00    21.959999\nFreq: B, Name: Close, dtype: float64",
+    "sma_20": 23.86,
+    "trend_direction": "rising"
+  },
+  "vix_regime": {
+    "regime": "elevated",
+    "vix_level": 21.959999084472656,
+    "description": "Elevated volatility - wider strikes, larger premiums available",
+    "trend_direction": "rising"
+  },
+  "breadth": {
+    "spy_return_1d": 0.63,
+    "rsp_return_1d": -0.31,
+    "breadth_spread_1d": -0.94,
+    "spy_return_5d": 6.25,
+    "rsp_return_5d": 4.95,
+    "breadth_spread_5d": -1.3,
+    "breadth_signal": "narrow_leadership"
+  },
+  "yields": {
+    "yield_2y": 4.74,
+    "yield_10y": 5.13,
+    "spread_2s10s": 0.39,
+    "curve_signal": "normal"
+  },
+  "credit_spread": {
+    "hy_oas": 3.68,
+    "credit_state": "normal"
+  },
+  "financial_conditions": {
+    "nfci": -0.444,
+    "conditions_state": "normal"
+  },
+  "economic_events": [
+    {
+      "event": "FOMC",
+      "date": "",
+      "impact": "high",
+      "description": "Federal Reserve interest rate decision \u2014 dominates all markets"
+    },
+    {
+      "event": "CPI",
+      "date": "",
+      "impact": "high",
+      "description": "Consumer Price Index \u2014 major inflation indicator"
+    },
+    {
+      "event": "PPI",
+      "date": "",
+      "impact": "high",
+      "description": "Producer Price Index \u2014 inflation leading indicator"
+    },
+    {
+      "event": "NFP",
+      "date": "",
+      "impact": "high",
+      "description": "Non-Farm Payrolls (first Friday of month) \u2014 major jobs data"
+    },
+    {
+      "event": "PCE",
+      "date": "",
+      "impact": "high",
+      "description": "Personal Consumption Expenditures \u2014 Fed's preferred inflation gauge"
+    },
+    {
+      "event": "GDP",
+      "date": "",
+      "impact": "high",
+      "description": "Gross Domestic Product \u2014 quarterly economic growth"
+    },
+    {
+      "event": "JOLTS",
+      "date": "",
+      "impact": "high",
+      "description": "Job Openings \u2014 labor market health"
+    },
+    {
+      "event": "Retail Sales",
+      "date": "",
+      "impact": "high",
+      "description": "Consumer spending indicator"
+    },
+    {
+      "event": "Jobless Claims",
+      "date": "",
+      "impact": "high",
+      "description": "Weekly unemployment claims (every Thursday)"
+    }
+  ],
+  "has_high_impact_event": true,
+  "holding_window": {
+    "has_earnings_risk": false,
+    "has_fomc": false,
+    "has_cpi_nfp": false,
+    "high_impact_count": 0,
+    "events": [],
+    "risk_level": "low",
+    "event_days": []
+  },
+  "regime_persistence": {
+    "is_stable": false,
+    "transition_direction": "calming",
+    "vix_5d_change_pct": -17.51,
+    "regime_days": 2,
+    "persistence_score": 0.2
+  },
+  "skew": {
+    "skew": 148.46,
+    "skew_sma20": 146.72,
+    "skew_state": "extreme_fear",
+    "skew_vs_sma": 1.74
+  },
+  "market_put_call": {
+    "market_pc_ratio": 0.827,
+    "market_pc_state": "neutral",
+    "spy_call_volume": 710391,
+    "spy_put_volume": 587348
+  },
+  "vix_term_structure": {
+    "term_structure": "mixed",
+    "near_term": "flat",
+    "far_term": "flat",
+    "vix9d": 22.889999389648438,
+    "vix": 21.959999084472656,
+    "vix3m": 22.6299991607666
+  },
+  "cot_positioning": {
+    "net_position": -36220,
+    "percentile": 84.3,
+    "signal": "long",
+    "trend": "unwinding",
+    "weeks_of_data": 52
+  },
+  "macro_surprise": {
+    "signal": "unavailable"
+  },
+  "cross_asset": {
+    "bonds_20y": {
+      "return_5d": -0.22,
+      "return_1d": 0.3,
+      "signal": "neutral"
+    },
+    "us_dollar": {
+      "return_5d": 0.17,
+      "return_1d": 0.37,
+      "signal": "neutral"
+    },
+    "crude_oil": {
+      "return_5d": 3.08,
+      "return_1d": -0.22,
+      "signal": "neutral"
+    },
+    "composite": "mixed",
+    "headwinds": 1,
+    "tailwinds": 0
+  },
+  "sector_news": {
+    "Technology": [
+      {
+        "headline": "What's behind the surge in cybersecurity stocks. Plus, chip names extend their rebound",
+        "source": "CNBC",
+        "sentiment": 0.178
+      },
+      {
+        "headline": "Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress",
+        "source": "CNBC",
+        "sentiment": 0.459
+      },
+      {
+        "headline": "Apple taps news publishers to power responses from Siri AI - Reuters",
+        "source": "Reuters",
+        "sentiment": 0.0
+      },
+      {
+        "headline": "Anthropic delays next AI model pretraining until January, Amodei says in new safety post",
+        "source": "CNBC",
+        "sentiment": 0.421
+      },
+      {
+        "headline": "We're making a second buy in our other chip stock",
+        "source": "CNBC",
+        "sentiment": 0.0
+      }
+    ],
+    "Financials": [
+      {
+        "headline": "ECB's Lagarde urges governments to pick female central bankers - Reuters",
+        "source": "Reuters",
+        "sentiment": 0.0
+      },
+      {
+        "headline": "Australia's financial system faces rising risks from AI, central banker says - Reuters",
+        "source": "Reuters",
+        "sentiment": -0.273
+      }
+    ],
+    "Energy": [
+      {
+        "headline": "Venezuela opposition targets $200 billion energy rebuild, eyes IMF-backed reserves boost - Reuters",
+        "source": "Reuters",
+        "sentiment": 0.586
+      },
+      {
+        "headline": "EXCLUSIVE: Iraq denies intention to suspend OPEC membership, dispute with Saudi Arabia - Reuters",
+        "source": "Reuters",
+        "sentiment": -0.677
+      },
+      {
+        "headline": "Oil stocks in US strategic petroleum reserve fall to lowest level since 1982 - Reuters",
+        "source": "Reuters",
+        "sentiment": -0.382
+      },
+      {
+        "headline": "Tehran plans daily power cuts as Iran faces energy shortages - Reuters",
+        "source": "Reuters",
+        "sentiment": -0.178
+      },
+      {
+        "headline": "Russia hits energy sites in six Ukrainian regions, officials say - Reuters",
+        "source": "Reuters",
+        "sentiment": 0.273
+      }
+    ],
+    "Industrials": [
+      {
+        "headline": "Cramer likes this transport stock and sees knock-on benefits from Anthropic's comeback",
+        "source": "CNBC",
+        "sentiment": 0.66
+      },
+      {
+        "headline": "We're booking profits in an industrial stock hovering near record highs",
+        "source": "CNBC",
+        "sentiment": 0.44
+      }
+    ],
+    "Consumer Discretionary": [
+      {
+        "headline": "Black Friday sales point to a strong holiday season for our favorite retail stocks",
+        "source": "CNBC",
+        "sentiment": 0.84
+      },
+      {
+        "headline": "India's GDP growth beats forecasts as consumers keep spending - Reuters",
+        "source": "Reuters",
+        "sentiment": 0.382
+      }
+    ],
+    "Communication Services": [
+      {
+        "headline": "Pakistan asks Netflix to block Indian content, citing curbs on Pakistani shows in India - Reuters",
+        "source": "Reuters",
+        "sentiment": -0.44
+      }
+    ],
+    "Materials": [
+      {
+        "headline": "Assad adviser wanted over 2013 chemical attacks arrested in Beirut, sources say - Reuters",
+        "source": "Reuters",
+        "sentiment": -0.718
+      },
+      {
+        "headline": "Gold heads for third monthly drop on higher dollar and rate-hike bets - Reuters",
+        "source": "Reuters",
+        "sentiment": -0.273
+      },
+      {
+        "headline": "Most Gulf equities gain on global rally, gold rebound; Houthi threats keep caution high - Reuters",
+        "source": "Reuters",
+        "sentiment": 0.218
+      }
+    ],
+    "macro": [
+      {
+        "headline": "Law firm that beat Trump's 'liberation day' tariffs weighs suit against new proposed duties",
+        "source": "CNBC",
+        "sentiment": 0.0
+      },
+      {
+        "headline": "COMMENTARY: LNG glut offers a bargain war-scarred buyers can\u2019t ignore - Reuters",
+        "source": "Reuters",
+        "sentiment": -0.178
+      },
+      {
+        "headline": "Spain's PM Sanchez concedes defeat in election, EFE reports - Reuters",
+        "source": "Reuters",
+        "sentiment": -0.459
+      },
+      {
+        "headline": "PODCAST: Netanyahu's power play, Spain election and Japan's data center backlash - Reuters",
+        "source": "Reuters",
+        "sentiment": 0.34
+      },
+      {
+        "headline": "Yemen war can end 'tomorrow' if Houthis come to the table, Saudi-led coalition official says - Reuters",
+        "source": "Reuters",
+        "sentiment": -0.599
+      },
+      {
+        "headline": "Spain's conservatives win election, expected to rule with far right - Reuters",
+        "source": "Reuters",
+        "sentiment": 0.586
+      }
+    ]
+  },
+  "timestamp": "2026-11-30T19:37:59.887249"
+}
