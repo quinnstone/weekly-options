@@ -1,0 +1,44 @@
+[
+  {
+    "ticker": "DIS",
+    "direction": "call",
+    "strike": 127.0,
+    "original_premium": 2.27,
+    "original_price": 128.59,
+    "signal": "ADJUST",
+    "detail": "Delta shifted from 0.51 to 0.67 (price moved from $128.59 to $128.59). Consider re-selecting strike closer to current price.",
+    "current_price": 128.59,
+    "new_delta": 0.667,
+    "new_premium": null,
+    "gap_pct": null,
+    "timestamp": "2026-11-30T23:25:58.952434"
+  },
+  {
+    "ticker": "DLTR",
+    "direction": "call",
+    "strike": 147.0,
+    "original_premium": 3.41,
+    "original_price": 147.31,
+    "signal": "GO",
+    "detail": "Flat since open (-0.5%) \u2014 no strong confirmation yet.",
+    "current_price": 147.25,
+    "new_delta": 0.527,
+    "new_premium": 3.41,
+    "gap_pct": -0.32,
+    "timestamp": "2026-11-30T23:25:59.135011"
+  },
+  {
+    "ticker": "EEM",
+    "direction": "call",
+    "strike": 59.0,
+    "original_premium": 1.31,
+    "original_price": 59.76,
+    "signal": "SKIP",
+    "detail": "Gap +2.5% exceeds 2% threshold \u2014 move may be priced in",
+    "current_price": 59.74,
+    "new_delta": 0.621,
+    "new_premium": null,
+    "gap_pct": 2.5,
+    "timestamp": "2026-11-30T23:25:59.353123"
+  }
+]
