@@ -4428,6 +4428,21 @@
         },
         "promoted_from_bench": true
       }
+    },
+    {
+      "timestamp": "2026-12-01T02:30:33.116274",
+      "week": "2026-W48",
+      "agent": "position_monitor",
+      "ticker": "DLTR",
+      "mechanical_signal": "WARNING",
+      "agent_signal": "WARNING",
+      "override": false,
+      "outcome": null,
+      "context": {
+        "urgency": "ROUTINE",
+        "option_return_pct": -35.2,
+        "has_agent_analysis": false
+      }
     }
   ],
   "weekly_summaries": []
