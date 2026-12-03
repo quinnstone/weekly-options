@@ -1,0 +1,327 @@
+{
+  "vix": {
+    "current": 21.75,
+    "previous_close": 18.3799991607666,
+    "change": 3.37,
+    "change_pct": 18.34,
+    "trend_20d": "Date\n2026-11-06 00:00:00-06:00    25.639999\n2026-11-09 00:00:00-06:00    19.920000\n2026-11-10 00:00:00-06:00    19.459999\n2026-11-11 00:00:00-06:00    17.490000\n2026-11-12 00:00:00-06:00    18.700001\n2026-11-13 00:00:00-06:00    19.299999\n2026-11-16 00:00:00-06:00    22.910000\n2026-11-17 00:00:00-06:00    25.459999\n2026-11-18 00:00:00-06:00    24.559999\n2026-11-19 00:00:00-06:00    28.440001\n2026-11-20 00:00:00-06:00    35.889999\n2026-11-23 00:00:00-06:00    26.620001\n2026-11-24 00:00:00-06:00    26.360001\n2026-11-25 00:00:00-06:00    28.290001\n2026-11-26 00:00:00-06:00    26.799999\n2026-11-27 00:00:00-06:00    23.809999\n2026-11-30 00:00:00-06:00    21.959999\n2026-12-01 00:00:00-06:00    19.260000\n2026-12-02 00:00:00-06:00    18.379999\n2026-12-03 00:00:00-06:00    21.750000\nFreq: B, Name: Close, dtype: float64",
+    "sma_20": 23.55,
+    "trend_direction": "rising"
+  },
+  "vix_regime": {
+    "regime": "elevated",
+    "vix_level": 21.75,
+    "description": "Elevated volatility - wider strikes, larger premiums available",
+    "trend_direction": "rising"
+  },
+  "breadth": {
+    "spy_return_1d": -0.03,
+    "rsp_return_1d": 0.47,
+    "breadth_spread_1d": 0.5,
+    "spy_return_5d": 2.79,
+    "rsp_return_5d": 2.65,
+    "breadth_spread_5d": -0.15,
+    "breadth_signal": "neutral"
+  },
+  "yields": {
+    "yield_2y": 4.68,
+    "yield_10y": 4.97,
+    "spread_2s10s": 0.29,
+    "curve_signal": "normal"
+  },
+  "credit_spread": {
+    "hy_oas": 3.51,
+    "credit_state": "normal"
+  },
+  "financial_conditions": {
+    "nfci": -0.407,
+    "conditions_state": "normal"
+  },
+  "economic_events": [
+    {
+      "event": "FOMC",
+      "date": "",
+      "impact": "high",
+      "description": "Federal Reserve interest rate decision \u2014 dominates all markets"
+    },
+    {
+      "event": "CPI",
+      "date": "",
+      "impact": "high",
+      "description": "Consumer Price Index \u2014 major inflation indicator"
+    },
+    {
+      "event": "PPI",
+      "date": "",
+      "impact": "high",
+      "description": "Producer Price Index \u2014 inflation leading indicator"
+    },
+    {
+      "event": "NFP",
+      "date": "",
+      "impact": "high",
+      "description": "Non-Farm Payrolls (first Friday of month) \u2014 major jobs data"
+    },
+    {
+      "event": "PCE",
+      "date": "",
+      "impact": "high",
+      "description": "Personal Consumption Expenditures \u2014 Fed's preferred inflation gauge"
+    },
+    {
+      "event": "GDP",
+      "date": "",
+      "impact": "high",
+      "description": "Gross Domestic Product \u2014 quarterly economic growth"
+    },
+    {
+      "event": "JOLTS",
+      "date": "",
+      "impact": "high",
+      "description": "Job Openings \u2014 labor market health"
+    },
+    {
+      "event": "Retail Sales",
+      "date": "",
+      "impact": "high",
+      "description": "Consumer spending indicator"
+    },
+    {
+      "event": "Jobless Claims",
+      "date": "",
+      "impact": "high",
+      "description": "Weekly unemployment claims (every Thursday)"
+    }
+  ],
+  "has_high_impact_event": true,
+  "holding_window": {
+    "has_earnings_risk": false,
+    "has_fomc": false,
+    "has_cpi_nfp": false,
+    "high_impact_count": 0,
+    "events": [],
+    "risk_level": "low",
+    "event_days": []
+  },
+  "regime_persistence": {
+    "is_stable": false,
+    "transition_direction": "calming",
+    "vix_5d_change_pct": -18.84,
+    "regime_days": 1,
+    "persistence_score": 0.1
+  },
+  "skew": {
+    "skew": 152.8,
+    "skew_sma20": 146.85,
+    "skew_state": "extreme_fear",
+    "skew_vs_sma": 5.95
+  },
+  "market_put_call": {
+    "market_pc_ratio": 0.657,
+    "market_pc_state": "bullish",
+    "spy_call_volume": 39921,
+    "spy_put_volume": 26211
+  },
+  "vix_term_structure": {
+    "term_structure": "backwardation",
+    "near_term": "contango",
+    "far_term": "backwardation",
+    "vix9d": 17.760000228881836,
+    "vix": 21.75,
+    "vix3m": 20.25
+  },
+  "cot_positioning": {
+    "net_position": -36220,
+    "percentile": 84.3,
+    "signal": "long",
+    "trend": "unwinding",
+    "weeks_of_data": 52
+  },
+  "macro_surprise": {
+    "signal": "unavailable"
+  },
+  "cross_asset": {
+    "bonds_20y": {
+      "return_5d": -2.97,
+      "return_1d": -0.1,
+      "signal": "tailwind"
+    },
+    "us_dollar": {
+      "return_5d": 1.22,
+      "return_1d": 0.17,
+      "signal": "headwind"
+    },
+    "crude_oil": {
+      "return_5d": 3.98,
+      "return_1d": 1.33,
+      "signal": "neutral"
+    },
+    "composite": "risk_off",
+    "headwinds": 2,
+    "tailwinds": 1
+  },
+  "sector_news": {
+    "Technology": [
+      {
+        "headline": "COMMENTARY: TRADING DAY AI nerves, dollar's verve - Reuters",
+        "source": "Reuters",
+        "sentiment": -0.103
+      },
+      {
+        "headline": "Nvidia has told US government it will cooperate with investigations, Rubio says - Reuters",
+        "source": "Reuters",
+        "sentiment": 0.0
+      },
+      {
+        "headline": "Rubio warns Ukraine war \u2018metastasizing\u2019 across Europe as Russia\u2019s neighbors tighten borders",
+        "source": "CNBC",
+        "sentiment": -0.649
+      },
+      {
+        "headline": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
+        "source": "CNBC",
+        "sentiment": 0.103
+      },
+      {
+        "headline": "HSBC rolls out Apple Pay for credit card customers in India - Reuters",
+        "source": "Reuters",
+        "sentiment": 0.296
+      }
+    ],
+    "Financials": [
+      {
+        "headline": "EXCLUSIVE: US Treasury moves to block UAE branches of Pakistan's United Bank Limited over Iran transactions - Reuters",
+        "source": "Reuters",
+        "sentiment": 0.258
+      },
+      {
+        "headline": "Israeli troops demolish six settler outposts, military says, in rare West Bank crackdown - Reuters",
+        "source": "Reuters",
+        "sentiment": 0.0
+      },
+      {
+        "headline": "Mortgage refinance demand plunges 13%, even as rates briefly fall back",
+        "source": "CNBC",
+        "sentiment": -0.128
+      },
+      {
+        "headline": "HSBC rolls out Apple Pay for credit card customers in India - Reuters",
+        "source": "Reuters",
+        "sentiment": 0.296
+      },
+      {
+        "headline": "Tech stocks lag as traders weigh AI trade, Fed path - Reuters",
+        "source": "Reuters",
+        "sentiment": -0.34
+      }
+    ],
+    "Energy": [
+      {
+        "headline": "Oil falls as investors weigh mounting supply against Gulf shipping attacks - Reuters",
+        "source": "Reuters",
+        "sentiment": -0.44
+      },
+      {
+        "headline": "Iran threatens to destroy regional energy infrastructure if its own facilities are attacked - Reuters",
+        "source": "Reuters",
+        "sentiment": -0.791
+      },
+      {
+        "headline": "Gulf oil exports edge down in November as ship attacks stay near record high - Reuters",
+        "source": "Reuters",
+        "sentiment": -0.44
+      },
+      {
+        "headline": "Mortgage refinance demand plunges 13%, even as rates briefly fall back",
+        "source": "CNBC",
+        "sentiment": -0.128
+      },
+      {
+        "headline": "Nigeria's Dangote refinery shares slip in second day of trading after record IPO - Reuters",
+        "source": "Reuters",
+        "sentiment": 0.296
+      }
+    ],
+    "Industrials": [
+      {
+        "headline": "Iran threatens to destroy regional energy infrastructure if its own facilities are attacked - Reuters",
+        "source": "Reuters",
+        "sentiment": -0.791
+      },
+      {
+        "headline": "Trump says Turkey agreed to get rid of Russian S-400 defenses - Reuters",
+        "source": "Reuters",
+        "sentiment": 0.421
+      }
+    ],
+    "Consumer Discretionary": [
+      {
+        "headline": "A pullback gives us a chance to buy more of this rallying retail stock",
+        "source": "CNBC",
+        "sentiment": 0.25
+      }
+    ],
+    "Consumer Staples": [
+      {
+        "headline": "Trump administration proposes first definition for ultraprocessed foods, new school lunch rules",
+        "source": "CNBC",
+        "sentiment": 0.0
+      }
+    ],
+    "Materials": [
+      {
+        "headline": "APL Apollo shares rise after Tata Steel revamps deal, easing investor concerns - Reuters",
+        "source": "Reuters",
+        "sentiment": 0.494
+      },
+      {
+        "headline": "Tata Capital to go slow on gold loans despite 500-branch expansion target",
+        "source": "Bloomberg",
+        "sentiment": 0.0
+      }
+    ],
+    "macro": [
+      {
+        "headline": "What will happen to Warren Buffett\u2019s $158 billion fortune?",
+        "source": "CNBC",
+        "sentiment": 0.0
+      },
+      {
+        "headline": "COMMENTARY: Asia's LNG imports set for 2026 drop as Iran conflict bites - Reuters",
+        "source": "Reuters",
+        "sentiment": -0.527
+      },
+      {
+        "headline": "Trump clears Syria to receive US military assistance in latest step towards normalising ties - Reuters",
+        "source": "Reuters",
+        "sentiment": 0.077
+      },
+      {
+        "headline": "Rubio warns of Russia-Ukraine war spillover with 'unimaginable' dangers - Reuters",
+        "source": "Reuters",
+        "sentiment": -0.818
+      },
+      {
+        "headline": "Jim Cramer: This is the ultimate takeaway from Warren Buffett's investing legacy",
+        "source": "CNBC",
+        "sentiment": 0.0
+      },
+      {
+        "headline": "Warren Buffett\u2019s wisdom will long outlive him: \u2018You\u2019ll always get back more than you give away\u2019",
+        "source": "CNBC",
+        "sentiment": 0.527
+      },
+      {
+        "headline": "Private companies added 76,000 jobs in November, close to expectations",
+        "source": "CNBC",
+        "sentiment": 0.0
+      },
+      {
+        "headline": "US Treasury says its moves to isolate Iran's economy are working - Reuters",
+        "source": "Reuters",
+        "sentiment": 0.0
+      }
+    ]
+  },
+  "timestamp": "2026-12-03T08:04:19.191506"
+}
