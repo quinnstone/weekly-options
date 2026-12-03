@@ -1,0 +1,41 @@
+{
+  "run_date": "2026-12-03",
+  "weeks": 26,
+  "leader_def": "21d>15.0%",
+  "h1_consolidation_entry": {
+    "consolidating": {
+      "n": 39,
+      "avg_next_wk": 0.411,
+      "median_next_wk": 1.14,
+      "win_rate": 0.615
+    },
+    "extended": {
+      "n": 75,
+      "avg_next_wk": -3.028,
+      "median_next_wk": -3.11,
+      "win_rate": 0.32
+    },
+    "other": {
+      "n": 124,
+      "avg_next_wk": -0.637,
+      "median_next_wk": -1.245,
+      "win_rate": 0.427
+    }
+  },
+  "h2_regime_participation": {
+    "OFF": {
+      "n": 147,
+      "avg_next_wk": -0.698,
+      "median_next_wk": -0.66,
+      "win_rate": 0.463
+    },
+    "ON": {
+      "n": 91,
+      "avg_next_wk": -2.061,
+      "median_next_wk": -1.96,
+      "win_rate": 0.363
+    }
+  },
+  "h2_weeks_on": 7,
+  "h2_weeks_off": 18
+}
