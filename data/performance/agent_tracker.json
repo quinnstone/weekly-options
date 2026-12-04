@@ -4488,6 +4488,21 @@
         "option_return_pct": -51.0,
         "has_agent_analysis": false
       }
+    },
+    {
+      "timestamp": "2026-12-04T04:52:54.821803",
+      "week": "2026-W48",
+      "agent": "position_monitor",
+      "ticker": "DLTR",
+      "mechanical_signal": "STOP_HIT",
+      "agent_signal": "STOP_HIT",
+      "override": false,
+      "outcome": null,
+      "context": {
+        "urgency": "CRITICAL",
+        "option_return_pct": -51.0,
+        "has_agent_analysis": false
+      }
     }
   ],
   "weekly_summaries": []
