@@ -8,12 +8,12 @@ Hypothetical results assuming 1 contract purchased per pick.
 |--------|-------|
 | Weeks Tracked | 24 |
 | Total Picks | 70 |
-| Record | 20W - 33L - 17P |
-| Win Rate | 29% |
+| Record | 22W - 30L - 18P |
+| Win Rate | 31% |
 | Total Invested | $31,899.00 |
-| Total Returned | $21,186.00 |
-| **Net P&L** | **$-10,713.00** |
-| **ROI** | **-33.58%** |
+| Total Returned | $22,084.00 |
+| **Net P&L** | **$-9,815.00** |
+| **ROI** | **-30.77%** |
 
 | | Ticker | Date | P&L |
 |--|--------|------|-----|
@@ -26,13 +26,13 @@ Hypothetical results assuming 1 contract purchased per pick.
 
 ### Week of 2026-11-30 (exp. 2026-12-04)
 
-**0W-3L-0P** | Cost: $699.00 | Return: $0.00 | **P&L: $-699.00 (-100.0%)**
+**2W-0L-1P** | Cost: $699.00 | Return: $898.00 | **P&L: +$199.00 (+28.5%)**
 
 | # | Ticker | Dir | Strike | Entry | Close | Exit Val | P&L | Result |
 |---|--------|-----|--------|-------|-------|----------|-----|--------|
-| 1 | DIS | CALL | $127.00 | $2.27 | $nan | $0.00 | -$227.00 | LOSS |
-| 2 | DLTR | CALL | $147.00 | $3.41 | $nan | $0.00 | -$341.00 | LOSS |
-| 3 | EEM | CALL | $59.00 | $1.31 | $nan | $0.00 | -$131.00 | LOSS |
+| 1 | DIS | CALL | $127.00 | $2.27 | $130.03 | $3.03 | +$76.00 | WIN |
+| 2 | DLTR | CALL | $147.00 | $3.41 | $152.82 | $5.82 | +$241.00 | WIN |
+| 3 | EEM | CALL | $59.00 | $1.31 | $59.13 | $0.13 | -$118.00 | PARTIAL |
 
 ### Week of 2026-11-16 (exp. 2026-11-20)
 
@@ -264,4 +264,4 @@ Hypothetical results assuming 1 contract purchased per pick.
 
 ---
 
-*Last updated: 2026-12-04 21:12 ET*
+*Last updated: 2026-12-04 21:34 ET*
