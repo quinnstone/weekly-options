@@ -1999,7 +1999,7 @@
     },
     "strike": 460.0,
     "expiry": "2026-12-11",
-    "premium": 9.82,
+    "premium": 10.3,
     "confidence": 0.551,
     "current_price": 458.57,
     "breakeven": 450.18,
@@ -2023,6 +2023,7 @@
       "delta_stop": 0.1,
       "instruction": "Time-decay-aware exits: take 40% day-1 / 35% day-2 / 25% day-3 / 15% day-4 profit. Hard stop at 50% loss. Exit if delta < 0.10. Breakeven requires 1.8% move to $450.18 (weekly expected move: 6.9%)."
     },
-    "git_sha": "e029106c509829fc2d59e895b3f4d282ab796a72"
+    "git_sha": "e029106c509829fc2d59e895b3f4d282ab796a72",
+    "original_premium_premarket": 9.82
   }
 ]

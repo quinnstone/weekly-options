@@ -150,7 +150,7 @@
       "direction": "put",
       "strike": 460.0,
       "expiry": "2026-12-11",
-      "premium": 9.82,
+      "premium": 10.3,
       "composite_score": 62.01,
       "confidence": 0.551,
       "current_price": 458.57,
@@ -203,5 +203,5 @@
       "active_regime": "elevated"
     }
   ],
-  "generated_at": "2026-12-07T19:59:34.949385"
+  "generated_at": "2026-12-07T22:20:34.587415"
 }

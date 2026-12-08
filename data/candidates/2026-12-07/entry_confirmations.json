@@ -1,0 +1,44 @@
+[
+  {
+    "ticker": "DIS",
+    "direction": "call",
+    "strike": 130.0,
+    "original_premium": 3.53,
+    "original_price": 132.94,
+    "signal": "ADJUST",
+    "detail": "Delta shifted from 0.51 to 0.74 (price moved from $132.94 to $132.94). Consider re-selecting strike closer to current price.",
+    "current_price": 132.94,
+    "new_delta": 0.745,
+    "new_premium": null,
+    "gap_pct": null,
+    "timestamp": "2026-12-07T22:20:32.545302"
+  },
+  {
+    "ticker": "TGT",
+    "direction": "call",
+    "strike": 175.0,
+    "original_premium": 4.97,
+    "original_price": 178.7,
+    "signal": "ADJUST",
+    "detail": "Delta shifted from 0.51 to 0.68 (price moved from $178.70 to $178.72). Consider re-selecting strike closer to current price.",
+    "current_price": 178.72,
+    "new_delta": 0.677,
+    "new_premium": null,
+    "gap_pct": null,
+    "timestamp": "2026-12-07T22:20:32.850018"
+  },
+  {
+    "ticker": "MSFT",
+    "direction": "put",
+    "strike": 460.0,
+    "original_premium": 10.3,
+    "original_price": 458.57,
+    "signal": "GO",
+    "detail": "Flat since open (+0.5%) \u2014 no strong confirmation yet.",
+    "current_price": 458.72,
+    "new_delta": 0.506,
+    "new_premium": 10.3,
+    "gap_pct": 1.44,
+    "timestamp": "2026-12-07T22:20:33.084923"
+  }
+]
