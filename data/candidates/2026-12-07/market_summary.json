@@ -1,0 +1,320 @@
+{
+  "vix": {
+    "current": 23.260000228881836,
+    "previous_close": 21.670000076293945,
+    "change": 1.59,
+    "change_pct": 7.34,
+    "trend_20d": "Date\n2026-11-10 00:00:00-06:00    19.459999\n2026-11-11 00:00:00-06:00    17.490000\n2026-11-12 00:00:00-06:00    18.700001\n2026-11-13 00:00:00-06:00    19.299999\n2026-11-16 00:00:00-06:00    22.910000\n2026-11-17 00:00:00-06:00    25.459999\n2026-11-18 00:00:00-06:00    24.559999\n2026-11-19 00:00:00-06:00    28.440001\n2026-11-20 00:00:00-06:00    35.889999\n2026-11-23 00:00:00-06:00    26.620001\n2026-11-24 00:00:00-06:00    26.360001\n2026-11-25 00:00:00-06:00    28.290001\n2026-11-26 00:00:00-06:00    26.799999\n2026-11-27 00:00:00-06:00    23.809999\n2026-11-30 00:00:00-06:00    21.959999\n2026-12-01 00:00:00-06:00    19.260000\n2026-12-02 00:00:00-06:00    18.379999\n2026-12-03 00:00:00-06:00    18.459999\n2026-12-04 00:00:00-06:00    21.670000\n2026-12-07 00:00:00-06:00    23.260000\nFreq: B, Name: Close, dtype: float64",
+    "sma_20": 23.35,
+    "trend_direction": "flat"
+  },
+  "vix_regime": {
+    "regime": "elevated",
+    "vix_level": 23.260000228881836,
+    "description": "Elevated volatility - wider strikes, larger premiums available",
+    "trend_direction": "flat"
+  },
+  "breadth": {
+    "spy_return_1d": -0.95,
+    "rsp_return_1d": -0.91,
+    "breadth_spread_1d": 0.04,
+    "spy_return_5d": -1.61,
+    "rsp_return_5d": 0.04,
+    "breadth_spread_5d": 1.64,
+    "breadth_signal": "broad_rally"
+  },
+  "yields": {
+    "yield_2y": 4.68,
+    "yield_10y": 4.97,
+    "spread_2s10s": 0.29,
+    "curve_signal": "normal"
+  },
+  "credit_spread": {
+    "hy_oas": 3.55,
+    "credit_state": "normal"
+  },
+  "financial_conditions": {
+    "nfci": -0.407,
+    "conditions_state": "normal"
+  },
+  "economic_events": [
+    {
+      "event": "FOMC",
+      "date": "",
+      "impact": "high",
+      "description": "Federal Reserve interest rate decision \u2014 dominates all markets"
+    },
+    {
+      "event": "CPI",
+      "date": "",
+      "impact": "high",
+      "description": "Consumer Price Index \u2014 major inflation indicator"
+    },
+    {
+      "event": "PPI",
+      "date": "",
+      "impact": "high",
+      "description": "Producer Price Index \u2014 inflation leading indicator"
+    },
+    {
+      "event": "NFP",
+      "date": "",
+      "impact": "high",
+      "description": "Non-Farm Payrolls (first Friday of month) \u2014 major jobs data"
+    },
+    {
+      "event": "PCE",
+      "date": "",
+      "impact": "high",
+      "description": "Personal Consumption Expenditures \u2014 Fed's preferred inflation gauge"
+    },
+    {
+      "event": "GDP",
+      "date": "",
+      "impact": "high",
+      "description": "Gross Domestic Product \u2014 quarterly economic growth"
+    },
+    {
+      "event": "JOLTS",
+      "date": "",
+      "impact": "high",
+      "description": "Job Openings \u2014 labor market health"
+    },
+    {
+      "event": "Retail Sales",
+      "date": "",
+      "impact": "high",
+      "description": "Consumer spending indicator"
+    },
+    {
+      "event": "Jobless Claims",
+      "date": "",
+      "impact": "high",
+      "description": "Weekly unemployment claims (every Thursday)"
+    }
+  ],
+  "has_high_impact_event": true,
+  "holding_window": {
+    "has_earnings_risk": false,
+    "has_fomc": false,
+    "has_cpi_nfp": false,
+    "high_impact_count": 0,
+    "events": [],
+    "risk_level": "low",
+    "event_days": []
+  },
+  "regime_persistence": {
+    "is_stable": false,
+    "transition_direction": "choppy",
+    "vix_5d_change_pct": 5.92,
+    "regime_days": 2,
+    "persistence_score": 0.2
+  },
+  "skew": {
+    "skew": 146.93,
+    "skew_sma20": 146.87,
+    "skew_state": "extreme_fear",
+    "skew_vs_sma": 0.06
+  },
+  "market_put_call": {
+    "market_pc_ratio": 1.149,
+    "market_pc_state": "cautious",
+    "spy_call_volume": 545016,
+    "spy_put_volume": 626438
+  },
+  "vix_term_structure": {
+    "term_structure": "backwardation",
+    "near_term": "backwardation",
+    "far_term": "flat",
+    "vix9d": 25.3799991607666,
+    "vix": 23.260000228881836,
+    "vix3m": 23.799999237060547
+  },
+  "cot_positioning": {
+    "net_position": -32650,
+    "percentile": 84.3,
+    "signal": "long",
+    "trend": "unwinding",
+    "weeks_of_data": 52
+  },
+  "macro_surprise": {
+    "signal": "unavailable"
+  },
+  "cross_asset": {
+    "bonds_20y": {
+      "return_5d": 0.94,
+      "return_1d": 0.15,
+      "signal": "neutral"
+    },
+    "us_dollar": {
+      "return_5d": 0.07,
+      "return_1d": -0.27,
+      "signal": "neutral"
+    },
+    "crude_oil": {
+      "return_5d": -5.63,
+      "return_1d": -2.24,
+      "signal": "neutral"
+    },
+    "composite": "mixed",
+    "headwinds": 1,
+    "tailwinds": 0
+  },
+  "sector_news": {
+    "Technology": [
+      {
+        "headline": "Nvidia lawyer says Megaspeed raised no 'red flags' during customer review - Reuters",
+        "source": "Reuters",
+        "sentiment": -0.296
+      },
+      {
+        "headline": "Eli Lilly makes its case for growth beyond obesity as cyclical fears hit AI stocks",
+        "source": "CNBC",
+        "sentiment": -0.052
+      },
+      {
+        "headline": "Stocks drop with Tesla, Nvidia; yields and dollar ease ahead of Fed - Reuters",
+        "source": "Reuters",
+        "sentiment": 0.103
+      },
+      {
+        "headline": "US lawmakers agree to require anti-collision tech on planes after Washington crash - Reuters",
+        "source": "Reuters",
+        "sentiment": -0.052
+      },
+      {
+        "headline": "We're booking big profits in our other cybersecurity stock",
+        "source": "CNBC",
+        "sentiment": 0.44
+      }
+    ],
+    "Financials": [
+      {
+        "headline": "Dollar eases before likely Fed rate hike this week - Reuters",
+        "source": "Reuters",
+        "sentiment": 0.318
+      },
+      {
+        "headline": "Stocks drop with Tesla, Nvidia; yields and dollar ease ahead of Fed - Reuters",
+        "source": "Reuters",
+        "sentiment": 0.103
+      },
+      {
+        "headline": "Sterling steadies after trough as markets focus on Fed meeting - Reuters",
+        "source": "Reuters",
+        "sentiment": 0.0
+      },
+      {
+        "headline": "In London, Zelenskiy says Russia wants to destroy UK's financial centre - Reuters",
+        "source": "Reuters",
+        "sentiment": -0.542
+      },
+      {
+        "headline": "Jobs report may resurface Fed debate over health of US labor market but won't stop rate hike - Reuters",
+        "source": "Reuters",
+        "sentiment": 0.325
+      }
+    ],
+    "Energy": [
+      {
+        "headline": "Oil settles down almost 2% on mixed supply outlook - Reuters",
+        "source": "Reuters",
+        "sentiment": 0.0
+      },
+      {
+        "headline": "Iran says four oil tankers hit mines, caught fire in Strait of Hormuz - Reuters",
+        "source": "Reuters",
+        "sentiment": -0.34
+      },
+      {
+        "headline": "Russia's Tatneft the latest to limit fuel sales after Ukrainian refinery attacks - Reuters",
+        "source": "Reuters",
+        "sentiment": -0.44
+      },
+      {
+        "headline": "Norway's government limits future Arctic oil drilling to secure backing for budget - Reuters",
+        "source": "Reuters",
+        "sentiment": 0.361
+      },
+      {
+        "headline": "COMMENTARY: Asia's refiners battle for profits as high fuel prices can't offset costs - Reuters",
+        "source": "Reuters",
+        "sentiment": 0.077
+      }
+    ],
+    "Health Care": [
+      {
+        "headline": "Healthcare stocks prove an antidote to tech tremors - Reuters",
+        "source": "Reuters",
+        "sentiment": 0.0
+      },
+      {
+        "headline": "Jobs report may resurface Fed debate over health of US labor market but won't stop rate hike - Reuters",
+        "source": "Reuters",
+        "sentiment": 0.325
+      },
+      {
+        "headline": "Eli Lilly's next-generation obesity drug is first to beat Zepbound on weight loss in a direct late-stage trial",
+        "source": "CNBC",
+        "sentiment": -0.318
+      }
+    ],
+    "Consumer Staples": [
+      {
+        "headline": "Hemp, Iran War, food stamps: what is in play as Congress weighs 'mega bill' to avert shutdown - Reuters",
+        "source": "Reuters",
+        "sentiment": -0.494
+      },
+      {
+        "headline": "US farm bill text released, calls for food-aid program renewal - Reuters",
+        "source": "Reuters",
+        "sentiment": 0.0
+      },
+      {
+        "headline": "Iran conflict lifts US household costs to $2,340, Moody's analyst says - Reuters",
+        "source": "Reuters",
+        "sentiment": -0.318
+      }
+    ],
+    "Materials": [
+      {
+        "headline": "Who are the militants behind the attack on Barrick's copper mine in Pakistan? - Reuters",
+        "source": "Reuters",
+        "sentiment": -0.477
+      },
+      {
+        "headline": "Huge car bomb was used in Pakistan gold mine attack, regional minister says - Reuters",
+        "source": "Reuters",
+        "sentiment": -0.612
+      }
+    ],
+    "macro": [
+      {
+        "headline": "US removes 8 Iran-linked tankers from sanctions list, appearing to clear the way for scrapping - Reuters",
+        "source": "Reuters",
+        "sentiment": 0.382
+      },
+      {
+        "headline": "More than 100 states sign declaration to uphold rules of war amid rising global violations - Reuters",
+        "source": "Reuters",
+        "sentiment": -0.807
+      },
+      {
+        "headline": "ICC states adopt resolution for trying to mitigate or delay US sanctions - Reuters",
+        "source": "Reuters",
+        "sentiment": -0.153
+      },
+      {
+        "headline": "France expects Russia to intensify attacks on Ukraine's civilians, hybrid warfare - Reuters",
+        "source": "Reuters",
+        "sentiment": -0.625
+      },
+      {
+        "headline": "Warship builder TKMS gives sales outlook below expectations, shares fall - Reuters",
+        "source": "Reuters",
+        "sentiment": 0.128
+      }
+    ]
+  },
+  "timestamp": "2026-12-07T19:58:01.729246"
+}

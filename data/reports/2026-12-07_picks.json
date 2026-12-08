@@ -1,0 +1,207 @@
+{
+  "date": "2026-12-07",
+  "market_context": {
+    "vix": 23.260000228881836,
+    "regime": "elevated",
+    "trend": "flat",
+    "holding_window": {
+      "has_earnings_risk": false,
+      "has_fomc": false,
+      "has_cpi_nfp": false,
+      "high_impact_count": 0,
+      "events": [],
+      "risk_level": "low",
+      "event_days": []
+    },
+    "regime_persistence": {
+      "is_stable": false,
+      "transition_direction": "choppy",
+      "vix_5d_change_pct": 5.92,
+      "regime_days": 2,
+      "persistence_score": 0.2
+    },
+    "macro_edge": {
+      "has_edge": true,
+      "confidence_multiplier": 0.95,
+      "regime": "elevated",
+      "reasons": [
+        "VIX elevated (23.3) \u2014 moderate edge",
+        "VIX regime transitioning (choppy) \u2014 signals may not hold 5 days"
+      ]
+    }
+  },
+  "picks": [
+    {
+      "ticker": "DIS",
+      "direction": "call",
+      "strike": 130.0,
+      "expiry": "2026-12-11",
+      "premium": 3.53,
+      "composite_score": 64.85,
+      "confidence": 0.522,
+      "current_price": 132.94,
+      "breakeven": 133.53,
+      "breakeven_move_pct": 0.44,
+      "expected_daily_move_pct": 2.57,
+      "estimated_delta": 0.511,
+      "entry": {
+        "method": "limit_monday_open",
+        "wait_minutes": 20,
+        "instruction": "Enter Monday morning. Wait 15-20 min after open for spread to tighten. Limit order at mid (3.53) or better. Skip if gap > 2%."
+      },
+      "exit": {
+        "profit_targets": {
+          "day_1": 40,
+          "day_2": 35,
+          "day_3": 25,
+          "day_4": 15
+        },
+        "stop_loss_pct": 50,
+        "delta_stop": 0.1,
+        "instruction": "Time-decay-aware exits: take 40% day-1 / 35% day-2 / 25% day-3 / 15% day-4 profit. Hard stop at 50% loss. Exit if delta < 0.10. Breakeven requires 0.4% move to $133.53 (weekly expected move: 5.7%)."
+      },
+      "earnings_warning": false,
+      "ensemble": {
+        "linear": 63.58,
+        "momentum": 79.82,
+        "reversion": 52.42,
+        "model_std": 11.25,
+        "consensus": "moderate"
+      },
+      "scores": {
+        "momentum": 87.68108053656442,
+        "mean_reversion": 65.0,
+        "regime_bias": 50.0,
+        "trend_persistence": 95.0,
+        "iv_mispricing": 35.0,
+        "flow_conviction": 40.0,
+        "event_risk": 63.0,
+        "liquidity": 55.21194,
+        "strike_efficiency": 65.0,
+        "theta_cost": 42.0
+      },
+      "pattern": {
+        "adjustment": 0,
+        "pattern_win_rate": null,
+        "pattern_observations": 0,
+        "pattern_key": "elevated|call|unknown|overbought|trending|fair"
+      },
+      "active_regime": "elevated"
+    },
+    {
+      "ticker": "TGT",
+      "direction": "call",
+      "strike": 175.0,
+      "expiry": "2026-12-11",
+      "premium": 4.97,
+      "composite_score": 63.75,
+      "confidence": 0.494,
+      "current_price": 178.7,
+      "breakeven": 179.97,
+      "breakeven_move_pct": 0.71,
+      "expected_daily_move_pct": 3.03,
+      "estimated_delta": 0.511,
+      "entry": {
+        "method": "limit_monday_open",
+        "wait_minutes": 20,
+        "instruction": "Enter Monday morning. Wait 15-20 min after open for spread to tighten. Limit order at mid (4.97) or better. Skip if gap > 2%."
+      },
+      "exit": {
+        "profit_targets": {
+          "day_1": 40,
+          "day_2": 35,
+          "day_3": 25,
+          "day_4": 15
+        },
+        "stop_loss_pct": 50,
+        "delta_stop": 0.1,
+        "instruction": "Time-decay-aware exits: take 40% day-1 / 35% day-2 / 25% day-3 / 15% day-4 profit. Hard stop at 50% loss. Exit if delta < 0.10. Breakeven requires 0.7% move to $179.97 (weekly expected move: 6.8%)."
+      },
+      "earnings_warning": false,
+      "ensemble": {
+        "linear": 63.18,
+        "momentum": 77.17,
+        "reversion": 51.46,
+        "model_std": 10.51,
+        "consensus": "moderate"
+      },
+      "scores": {
+        "momentum": 87.29515908569905,
+        "mean_reversion": 65.0,
+        "regime_bias": 50.0,
+        "trend_persistence": 85.0,
+        "iv_mispricing": 35.0,
+        "flow_conviction": 50.0,
+        "event_risk": 60.0,
+        "liquidity": 55.07128,
+        "strike_efficiency": 75.0,
+        "theta_cost": 37.0
+      },
+      "pattern": {
+        "adjustment": 0,
+        "pattern_win_rate": null,
+        "pattern_observations": 0,
+        "pattern_key": "elevated|call|unknown|overbought|trending|fair"
+      },
+      "active_regime": "elevated"
+    },
+    {
+      "ticker": "MSFT",
+      "direction": "put",
+      "strike": 460.0,
+      "expiry": "2026-12-11",
+      "premium": 9.82,
+      "composite_score": 62.01,
+      "confidence": 0.551,
+      "current_price": 458.57,
+      "breakeven": 450.18,
+      "breakeven_move_pct": 1.83,
+      "expected_daily_move_pct": 3.09,
+      "estimated_delta": -0.502,
+      "entry": {
+        "method": "limit_monday_open",
+        "wait_minutes": 20,
+        "instruction": "Enter Monday morning. Wait 15-20 min after open for spread to tighten. Limit order at mid (9.82) or better. Skip if gap > 2%."
+      },
+      "exit": {
+        "profit_targets": {
+          "day_1": 40,
+          "day_2": 35,
+          "day_3": 25,
+          "day_4": 15
+        },
+        "stop_loss_pct": 50,
+        "delta_stop": 0.1,
+        "instruction": "Time-decay-aware exits: take 40% day-1 / 35% day-2 / 25% day-3 / 15% day-4 profit. Hard stop at 50% loss. Exit if delta < 0.10. Breakeven requires 1.8% move to $450.18 (weekly expected move: 6.9%)."
+      },
+      "earnings_warning": false,
+      "ensemble": {
+        "linear": 61.6,
+        "momentum": 80.26,
+        "reversion": 44.59,
+        "model_std": 14.57,
+        "consensus": "moderate"
+      },
+      "scores": {
+        "momentum": 87.53272394294343,
+        "mean_reversion": 64.096,
+        "regime_bias": 60.0,
+        "trend_persistence": 85.0,
+        "iv_mispricing": 12.839999999999996,
+        "flow_conviction": 65.0,
+        "event_risk": 60.0,
+        "liquidity": 56.07296,
+        "strike_efficiency": 50.0,
+        "theta_cost": 37.0
+      },
+      "pattern": {
+        "adjustment": 0,
+        "pattern_win_rate": null,
+        "pattern_observations": 0,
+        "pattern_key": "elevated|put|unknown|oversold|trending|expensive"
+      },
+      "active_regime": "elevated"
+    }
+  ],
+  "generated_at": "2026-12-07T19:59:34.949385"
+}
