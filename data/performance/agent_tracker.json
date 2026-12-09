@@ -4589,6 +4589,21 @@
         "option_return_pct": -7.3,
         "has_agent_analysis": false
       }
+    },
+    {
+      "timestamp": "2026-12-08T23:00:17.058729",
+      "week": "2026-W49",
+      "agent": "position_monitor",
+      "ticker": "MSFT",
+      "mechanical_signal": "STOP_HIT",
+      "agent_signal": "STOP_HIT",
+      "override": false,
+      "outcome": null,
+      "context": {
+        "urgency": "ROUTINE",
+        "option_return_pct": -79.3,
+        "has_agent_analysis": false
+      }
     }
   ],
   "weekly_summaries": []
