@@ -4604,6 +4604,21 @@
         "option_return_pct": -79.3,
         "has_agent_analysis": false
       }
+    },
+    {
+      "timestamp": "2026-12-10T03:09:02.479020",
+      "week": "2026-W49",
+      "agent": "position_monitor",
+      "ticker": "MSFT",
+      "mechanical_signal": "HOLD",
+      "agent_signal": "HOLD",
+      "override": false,
+      "outcome": null,
+      "context": {
+        "urgency": "ELEVATED",
+        "option_return_pct": -26.0,
+        "has_agent_analysis": false
+      }
     }
   ],
   "weekly_summaries": []

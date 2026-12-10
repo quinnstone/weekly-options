@@ -1,0 +1,32 @@
+{
+  "positions": [
+    {
+      "ticker": "MSFT",
+      "direction": "put",
+      "strike": 460.0,
+      "entry_price": 458.57,
+      "current_price": 457.85,
+      "entry_premium": 10.3,
+      "current_option_price": 7.62,
+      "current_delta": null,
+      "stock_move_pct": -0.16,
+      "option_return_pct": -26.0,
+      "days_held": 3,
+      "today_target_pct": 15,
+      "price_source": "last_price",
+      "status": "HOLD",
+      "detail": "Theta accelerating. Down -26%. Consider closing to limit further decay."
+    }
+  ],
+  "alerts": [],
+  "agent_analysis": "",
+  "summary": {
+    "total_positions": 1,
+    "avg_return_pct": -26.0,
+    "targets_hit": 0,
+    "stops_hit": 0,
+    "urgency": "ELEVATED",
+    "day": "Thursday",
+    "days_to_expiry": 2
+  }
+}
