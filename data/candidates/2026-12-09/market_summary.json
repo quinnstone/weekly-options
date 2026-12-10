@@ -1,0 +1,371 @@
+{
+  "vix": {
+    "current": 20.729999542236328,
+    "previous_close": 21.829999923706055,
+    "change": -1.1,
+    "change_pct": -5.04,
+    "trend_20d": "Date\n2026-11-12 00:00:00-06:00    18.700001\n2026-11-13 00:00:00-06:00    19.299999\n2026-11-16 00:00:00-06:00    22.910000\n2026-11-17 00:00:00-06:00    25.459999\n2026-11-18 00:00:00-06:00    24.559999\n2026-11-19 00:00:00-06:00    28.440001\n2026-11-20 00:00:00-06:00    35.889999\n2026-11-23 00:00:00-06:00    26.620001\n2026-11-24 00:00:00-06:00    26.360001\n2026-11-25 00:00:00-06:00    28.290001\n2026-11-26 00:00:00-06:00    26.799999\n2026-11-27 00:00:00-06:00    23.809999\n2026-11-30 00:00:00-06:00    21.959999\n2026-12-01 00:00:00-06:00    19.260000\n2026-12-02 00:00:00-06:00    18.379999\n2026-12-03 00:00:00-06:00    18.459999\n2026-12-04 00:00:00-06:00    21.670000\n2026-12-07 00:00:00-06:00    23.260000\n2026-12-08 00:00:00-06:00    21.830000\n2026-12-09 00:00:00-06:00    20.730000\nFreq: B, Name: Close, dtype: float64",
+    "sma_20": 23.63,
+    "trend_direction": "falling"
+  },
+  "vix_regime": {
+    "regime": "elevated",
+    "vix_level": 20.729999542236328,
+    "description": "Elevated volatility - wider strikes, larger premiums available",
+    "trend_direction": "falling"
+  },
+  "breadth": {
+    "spy_return_1d": NaN,
+    "rsp_return_1d": NaN,
+    "breadth_spread_1d": NaN,
+    "spy_return_5d": NaN,
+    "rsp_return_5d": NaN,
+    "breadth_spread_5d": NaN,
+    "breadth_signal": "neutral"
+  },
+  "yields": {
+    "yield_2y": 4.68,
+    "yield_10y": 4.97,
+    "spread_2s10s": 0.29,
+    "curve_signal": "normal"
+  },
+  "credit_spread": {
+    "hy_oas": 3.6,
+    "credit_state": "normal"
+  },
+  "financial_conditions": {
+    "nfci": -0.422,
+    "conditions_state": "normal"
+  },
+  "economic_events": [
+    {
+      "event": "FOMC",
+      "date": "",
+      "impact": "high",
+      "description": "Federal Reserve interest rate decision \u2014 dominates all markets"
+    },
+    {
+      "event": "CPI",
+      "date": "",
+      "impact": "high",
+      "description": "Consumer Price Index \u2014 major inflation indicator"
+    },
+    {
+      "event": "PPI",
+      "date": "",
+      "impact": "high",
+      "description": "Producer Price Index \u2014 inflation leading indicator"
+    },
+    {
+      "event": "NFP",
+      "date": "",
+      "impact": "high",
+      "description": "Non-Farm Payrolls (first Friday of month) \u2014 major jobs data"
+    },
+    {
+      "event": "PCE",
+      "date": "",
+      "impact": "high",
+      "description": "Personal Consumption Expenditures \u2014 Fed's preferred inflation gauge"
+    },
+    {
+      "event": "GDP",
+      "date": "",
+      "impact": "high",
+      "description": "Gross Domestic Product \u2014 quarterly economic growth"
+    },
+    {
+      "event": "JOLTS",
+      "date": "",
+      "impact": "high",
+      "description": "Job Openings \u2014 labor market health"
+    },
+    {
+      "event": "Retail Sales",
+      "date": "",
+      "impact": "high",
+      "description": "Consumer spending indicator"
+    },
+    {
+      "event": "Jobless Claims",
+      "date": "",
+      "impact": "high",
+      "description": "Weekly unemployment claims (every Thursday)"
+    }
+  ],
+  "has_high_impact_event": true,
+  "holding_window": {
+    "has_earnings_risk": false,
+    "has_fomc": false,
+    "has_cpi_nfp": false,
+    "high_impact_count": 0,
+    "events": [],
+    "risk_level": "low",
+    "event_days": []
+  },
+  "regime_persistence": {
+    "is_stable": false,
+    "transition_direction": "escalating",
+    "vix_5d_change_pct": 12.79,
+    "regime_days": 4,
+    "persistence_score": 0.4
+  },
+  "skew": {
+    "skew": 137.02,
+    "skew_sma20": 145.91,
+    "skew_state": "elevated",
+    "skew_vs_sma": -8.89
+  },
+  "market_put_call": {
+    "market_pc_ratio": 1.101,
+    "market_pc_state": "cautious",
+    "spy_call_volume": 718615,
+    "spy_put_volume": 790924
+  },
+  "vix_term_structure": {
+    "term_structure": "mixed",
+    "near_term": "flat",
+    "far_term": "contango",
+    "vix9d": 21.690000534057617,
+    "vix": 20.729999542236328,
+    "vix3m": 22.079999923706055
+  },
+  "cot_positioning": {
+    "net_position": -32650,
+    "percentile": 84.3,
+    "signal": "long",
+    "trend": "unwinding",
+    "weeks_of_data": 52
+  },
+  "macro_surprise": {
+    "signal": "unavailable"
+  },
+  "cross_asset": {
+    "bonds_20y": {
+      "return_5d": NaN,
+      "return_1d": NaN,
+      "signal": "neutral"
+    },
+    "us_dollar": {
+      "return_5d": NaN,
+      "return_1d": NaN,
+      "signal": "neutral"
+    },
+    "crude_oil": {
+      "return_5d": NaN,
+      "return_1d": NaN,
+      "signal": "neutral"
+    },
+    "composite": "mixed",
+    "headwinds": 0,
+    "tailwinds": 0
+  },
+  "sector_news": {
+    "Technology": [
+      {
+        "headline": "Options Action live trading: Fed, Nvidia 10-Q, Broadcom earnings",
+        "source": "CNBC",
+        "sentiment": 0.0
+      },
+      {
+        "headline": "Hackers behind summer water utility intrusions used automated, low-sophistication malware, cybersecurity firm says - Reuters",
+        "source": "Reuters",
+        "sentiment": 0.0
+      },
+      {
+        "headline": "What's behind Wednesday's chip rally \u2014 plus, a bad stock, good company debate",
+        "source": "CNBC",
+        "sentiment": -0.153
+      },
+      {
+        "headline": "US House to consider bill with new China tech curbs amid Nvidia scandal - Reuters",
+        "source": "Reuters",
+        "sentiment": -0.44
+      },
+      {
+        "headline": "Options traders see historic earnings move for this Nvidia-linked giant",
+        "source": "CNBC",
+        "sentiment": 0.0
+      }
+    ],
+    "Financials": [
+      {
+        "headline": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+        "source": "CNBC",
+        "sentiment": 0.0
+      },
+      {
+        "headline": "The Fed comes out more hawkish \u2014 plus, we're making 2 price target hikes",
+        "source": "CNBC",
+        "sentiment": 0.0
+      },
+      {
+        "headline": "Fed poised to unveil rate hike, updated policymakers' projections - Reuters",
+        "source": "Reuters",
+        "sentiment": 0.25
+      },
+      {
+        "headline": "Gold rises as dollar pauses ahead of Fed rate decision - Reuters",
+        "source": "Reuters",
+        "sentiment": 0.0
+      },
+      {
+        "headline": "South Africa agrees $1 billion New Development Bank loan for passenger rail upgrades - Reuters",
+        "source": "Reuters",
+        "sentiment": 0.202
+      }
+    ],
+    "Energy": [
+      {
+        "headline": "Oil settles $1 lower on hefty US crude stock build - Reuters",
+        "source": "Reuters",
+        "sentiment": -0.71
+      },
+      {
+        "headline": "Iran\u2019s sanctions-busting oil trader is off death row and back in business in London - Reuters",
+        "source": "Reuters",
+        "sentiment": -0.599
+      },
+      {
+        "headline": "China's producer price inflation eases in November amid lower oil prices, soft demand - Reuters",
+        "source": "Reuters",
+        "sentiment": -0.103
+      },
+      {
+        "headline": "India allows refiners to use Chinese ships for Gulf oil, gas imports - Reuters",
+        "source": "Reuters",
+        "sentiment": 0.0
+      },
+      {
+        "headline": "Bessent says Iran's economy is collapsing as fresh sanctions target oil transport - Reuters",
+        "source": "Reuters",
+        "sentiment": 0.026
+      }
+    ],
+    "Industrials": [
+      {
+        "headline": "PepsiCo shakes up U.S. leadership, halts supply chain changes amid turnaround",
+        "source": "CNBC",
+        "sentiment": 0.0
+      },
+      {
+        "headline": "Chinese experts installed machinery at Iranian factory run by aerospace firm subject to US sanctions, sources say - Reuters",
+        "source": "Reuters",
+        "sentiment": 0.0
+      },
+      {
+        "headline": "Trump AI task force to host cybersecurity roundtable with critical infrastructure executives, official says - Reuters",
+        "source": "Reuters",
+        "sentiment": -0.318
+      },
+      {
+        "headline": "Bessent says Iran's economy is collapsing as fresh sanctions target oil transport - Reuters",
+        "source": "Reuters",
+        "sentiment": 0.026
+      }
+    ],
+    "Consumer Discretionary": [
+      {
+        "headline": "How Lowe's plans to gain more market share in a slow housing market",
+        "source": "CNBC",
+        "sentiment": 0.708
+      },
+      {
+        "headline": "Hackers behind summer water utility intrusions used automated, low-sophistication malware, cybersecurity firm says - Reuters",
+        "source": "Reuters",
+        "sentiment": 0.0
+      },
+      {
+        "headline": "Iraq's media regulator bans Grand Theft Auto VI, state media reports - Reuters",
+        "source": "Reuters",
+        "sentiment": 0.459
+      }
+    ],
+    "Communication Services": [
+      {
+        "headline": "Iraq's media regulator bans Grand Theft Auto VI, state media reports - Reuters",
+        "source": "Reuters",
+        "sentiment": 0.459
+      },
+      {
+        "headline": "Australia's social media ban turns one, but most teens are still online - Reuters",
+        "source": "Reuters",
+        "sentiment": -0.318
+      },
+      {
+        "headline": "GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave",
+        "source": "CNBC",
+        "sentiment": -0.34
+      }
+    ],
+    "Materials": [
+      {
+        "headline": "Gold rises as dollar pauses ahead of Fed rate decision - Reuters",
+        "source": "Reuters",
+        "sentiment": 0.0
+      }
+    ],
+    "Utilities": [
+      {
+        "headline": "Hackers behind summer water utility intrusions used automated, low-sophistication malware, cybersecurity firm says - Reuters",
+        "source": "Reuters",
+        "sentiment": 0.0
+      },
+      {
+        "headline": "US Senate narrowly rejects bid to stop Trump's Saudi nuclear deal - Reuters",
+        "source": "Reuters",
+        "sentiment": -0.66
+      }
+    ],
+    "Real Estate": [
+      {
+        "headline": "How Lowe's plans to gain more market share in a slow housing market",
+        "source": "CNBC",
+        "sentiment": 0.708
+      }
+    ],
+    "macro": [
+      {
+        "headline": "US House votes to avert shutdown as Senate struggles to align on strategy - Reuters",
+        "source": "Reuters",
+        "sentiment": -0.494
+      },
+      {
+        "headline": "'Loss of innocence': Saudis adjust to life in the shadow of war - Reuters",
+        "source": "Reuters",
+        "sentiment": -0.557
+      },
+      {
+        "headline": "When will war be over, some Russians ask before Putin's marathon Q+A - Reuters",
+        "source": "Reuters",
+        "sentiment": -0.599
+      },
+      {
+        "headline": "Israel's Eisenkot seals coalition deal with Ultra-Orthodox party in major step toward ousting Netanyahu - Reuters",
+        "source": "Reuters",
+        "sentiment": 0.402
+      },
+      {
+        "headline": "France's GDP growth likely at 0.2% in 2026, 0.5% in 2027, Finance Minister says - Reuters",
+        "source": "Reuters",
+        "sentiment": 0.382
+      },
+      {
+        "headline": "China displays swarm and strike drones at air show as rivals assess capabilities - Reuters",
+        "source": "Reuters",
+        "sentiment": -0.128
+      },
+      {
+        "headline": "Iran war airspace curbs forced airlines to fly extra 73.3 million kilometers, IATA says - Reuters",
+        "source": "Reuters",
+        "sentiment": -0.784
+      },
+      {
+        "headline": "Senate releases text of temporary spending bill to avert December 12 US government shutdown - Reuters",
+        "source": "Reuters",
+        "sentiment": -0.178
+      }
+    ]
+  },
+  "timestamp": "2026-12-09T20:15:25.665243"
+}
