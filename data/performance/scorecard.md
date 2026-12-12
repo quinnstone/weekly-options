@@ -6,14 +6,14 @@ Hypothetical results assuming 1 contract purchased per pick.
 
 | Metric | Value |
 |--------|-------|
-| Weeks Tracked | 24 |
-| Total Picks | 70 |
-| Record | 22W - 30L - 18P |
-| Win Rate | 31% |
-| Total Invested | $31,899.00 |
-| Total Returned | $22,084.00 |
-| **Net P&L** | **$-9,815.00** |
-| **ROI** | **-30.77%** |
+| Weeks Tracked | 25 |
+| Total Picks | 73 |
+| Record | 23W - 31L - 19P |
+| Win Rate | 32% |
+| Total Invested | $33,779.00 |
+| Total Returned | $24,263.00 |
+| **Net P&L** | **$-9,516.00** |
+| **ROI** | **-28.17%** |
 
 | | Ticker | Date | P&L |
 |--|--------|------|-----|
@@ -23,6 +23,16 @@ Hypothetical results assuming 1 contract purchased per pick.
 ---
 
 ## Weekly Results
+
+### Week of 2026-12-07 (exp. 2026-12-11)
+
+**1W-1L-1P** | Cost: $1,880.00 | Return: $2,179.00 | **P&L: +$299.00 (+15.9%)**
+
+| # | Ticker | Dir | Strike | Entry | Close | Exit Val | P&L | Result |
+|---|--------|-----|--------|-------|-------|----------|-----|--------|
+| 1 | DIS | CALL | $130.00 | $3.53 | $131.70 | $1.70 | -$183.00 | PARTIAL |
+| 2 | TGT | CALL | $175.00 | $4.97 | $164.30 | $0.00 | -$497.00 | LOSS |
+| 3 | MSFT | PUT | $460.00 | $10.30 | $439.91 | $20.09 | +$979.00 | WIN |
 
 ### Week of 2026-11-30 (exp. 2026-12-04)
 
@@ -264,4 +274,4 @@ Hypothetical results assuming 1 contract purchased per pick.
 
 ---
 
-*Last updated: 2026-12-04 21:34 ET*
+*Last updated: 2026-12-12 05:23 ET*

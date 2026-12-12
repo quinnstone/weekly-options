@@ -3401,19 +3401,193 @@
       "graded_at": "2026-12-04T21:34:10.898685",
       "grader_version": 4,
       "grader_git_sha": "e45f8ae930db184c380ad573af959837bc0d59d4"
+    },
+    {
+      "pick_date": "2026-12-07",
+      "expiry": "2026-12-11",
+      "picks": [
+        {
+          "ticker": "DIS",
+          "direction": "call",
+          "strike": 130.0,
+          "entry_premium": 3.53,
+          "entry_cost": 353.0,
+          "closing_price": 131.7,
+          "exit_value_per_share": 1.7,
+          "exit_value_total": 170.0,
+          "pnl": -183.0,
+          "pnl_pct": -51.84,
+          "result": "PARTIAL",
+          "entry_signal": "ADJUST",
+          "diagnostics": {
+            "pre_run_5d_pct": 2.19,
+            "spy_week_move_pct": -2.7,
+            "rsi_at_entry": 74.93,
+            "premium_pct_of_spot": 2.66
+          },
+          "entry_features": {
+            "composite_score": 64.85,
+            "confidence": 0.522,
+            "raw_confidence": 0.385,
+            "scan_rank": 0.847,
+            "friday_score": NaN,
+            "iv_rank": 45.8,
+            "narrative_lean": null,
+            "narrative_conflict": null,
+            "scan_components": {
+              "momentum": 1.0,
+              "trend": 0.9513,
+              "volatility": 0.798,
+              "options": 0.4745,
+              "extremity": 0.784
+            },
+            "scores": {
+              "momentum": 87.68108053656442,
+              "mean_reversion": 65.0,
+              "regime_bias": 50.0,
+              "trend_persistence": 95.0,
+              "iv_mispricing": 35.0,
+              "flow_conviction": 40.0,
+              "event_risk": 63.0,
+              "liquidity": 55.21194,
+              "strike_efficiency": 65.0,
+              "theta_cost": 42.0
+            },
+            "ensemble_consensus": "moderate"
+          }
+        },
+        {
+          "ticker": "TGT",
+          "direction": "call",
+          "strike": 175.0,
+          "entry_premium": 4.97,
+          "entry_cost": 497.0,
+          "closing_price": 164.3,
+          "exit_value_per_share": 0,
+          "exit_value_total": 0,
+          "pnl": -497.0,
+          "pnl_pct": -100.0,
+          "result": "LOSS",
+          "entry_signal": "ADJUST",
+          "diagnostics": {
+            "pre_run_5d_pct": 2.83,
+            "spy_week_move_pct": -2.7,
+            "rsi_at_entry": 68.98,
+            "premium_pct_of_spot": 2.78
+          },
+          "entry_features": {
+            "composite_score": 63.75,
+            "confidence": 0.494,
+            "raw_confidence": 0.724,
+            "scan_rank": 0.6923,
+            "friday_score": NaN,
+            "iv_rank": 36.4,
+            "narrative_lean": null,
+            "narrative_conflict": null,
+            "scan_components": {
+              "momentum": 0.6088,
+              "trend": 0.8743,
+              "volatility": 0.84,
+              "options": 0.4437,
+              "extremity": 0.5652
+            },
+            "scores": {
+              "momentum": 87.29515908569905,
+              "mean_reversion": 65.0,
+              "regime_bias": 50.0,
+              "trend_persistence": 85.0,
+              "iv_mispricing": 35.0,
+              "flow_conviction": 50.0,
+              "event_risk": 60.0,
+              "liquidity": 55.07128,
+              "strike_efficiency": 75.0,
+              "theta_cost": 37.0
+            },
+            "ensemble_consensus": "moderate"
+          }
+        },
+        {
+          "ticker": "MSFT",
+          "direction": "put",
+          "strike": 460.0,
+          "entry_premium": 10.3,
+          "entry_cost": 1030.0,
+          "closing_price": 439.91,
+          "exit_value_per_share": 20.09,
+          "exit_value_total": 2009.0,
+          "pnl": 979.0,
+          "pnl_pct": 95.05,
+          "result": "WIN",
+          "entry_signal": "GO",
+          "diagnostics": {
+            "pre_run_5d_pct": -8.69,
+            "spy_week_move_pct": -2.7,
+            "rsi_at_entry": 32.38,
+            "premium_pct_of_spot": 2.25
+          },
+          "entry_features": {
+            "composite_score": 62.01,
+            "confidence": 0.551,
+            "raw_confidence": 0.583,
+            "scan_rank": 0.7152,
+            "friday_score": NaN,
+            "iv_rank": 7.1,
+            "narrative_lean": null,
+            "narrative_conflict": null,
+            "scan_components": {
+              "momentum": 0.8435,
+              "trend": 0.6609,
+              "volatility": 0.754,
+              "options": 0.6486,
+              "extremity": 0.4879
+            },
+            "scores": {
+              "momentum": 87.53272394294343,
+              "mean_reversion": 64.096,
+              "regime_bias": 60.0,
+              "trend_persistence": 85.0,
+              "iv_mispricing": 12.839999999999996,
+              "flow_conviction": 65.0,
+              "event_risk": 60.0,
+              "liquidity": 56.07296,
+              "strike_efficiency": 50.0,
+              "theta_cost": 37.0
+            },
+            "ensemble_consensus": "moderate"
+          }
+        }
+      ],
+      "total_cost": 1880.0,
+      "total_exit": 2179.0,
+      "total_pnl": 299.0,
+      "total_return_pct": 15.9,
+      "wins": 1,
+      "losses": 1,
+      "partials": 1,
+      "win_rate": 0.3333,
+      "traded_count": 1,
+      "traded_cost": 1030.0,
+      "traded_pnl": 979.0,
+      "traded_return_pct": 95.05,
+      "traded_wins": 1,
+      "traded_losses": 0,
+      "traded_partials": 0,
+      "graded_at": "2026-12-12T05:23:27.918341",
+      "grader_version": 4,
+      "grader_git_sha": "dbbc836712eea1f543789a5d7d2d8ed9f574796d"
     }
   ],
   "all_time": {
-    "total_weeks": 24,
-    "total_picks": 70,
-    "wins": 22,
-    "losses": 30,
-    "partials": 18,
-    "win_rate": 0.3143,
-    "total_invested": 31899.0,
-    "total_returned": 22084.0,
-    "total_pnl": -9815.0,
-    "total_return_pct": -30.77,
+    "total_weeks": 25,
+    "total_picks": 73,
+    "wins": 23,
+    "losses": 31,
+    "partials": 19,
+    "win_rate": 0.3151,
+    "total_invested": 33779.0,
+    "total_returned": 24263.0,
+    "total_pnl": -9516.0,
+    "total_return_pct": -28.17,
     "best_pick": {
       "ticker": "ZS",
       "date": "2026-08-10",
@@ -3426,13 +3600,13 @@
       "pnl": -965.0,
       "pnl_pct": -100.0
     },
-    "traded_picks": 26,
-    "traded_wins": 8,
+    "traded_picks": 27,
+    "traded_wins": 9,
     "traded_losses": 13,
     "traded_partials": 5,
-    "traded_win_rate": 0.3077,
-    "traded_invested": 11626.0,
-    "traded_pnl": -3765.0,
-    "traded_return_pct": -32.38
+    "traded_win_rate": 0.3333,
+    "traded_invested": 12656.0,
+    "traded_pnl": -2786.0,
+    "traded_return_pct": -22.01
   }
 }

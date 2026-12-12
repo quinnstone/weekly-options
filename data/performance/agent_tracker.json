@@ -4583,7 +4583,10 @@
       "mechanical_signal": "HOLD",
       "agent_signal": "HOLD",
       "override": false,
-      "outcome": null,
+      "outcome": {
+        "result": "WIN",
+        "pnl": 979.0
+      },
       "context": {
         "urgency": "ROUTINE",
         "option_return_pct": -7.3,
@@ -4598,7 +4601,10 @@
       "mechanical_signal": "STOP_HIT",
       "agent_signal": "STOP_HIT",
       "override": false,
-      "outcome": null,
+      "outcome": {
+        "result": "WIN",
+        "pnl": 979.0
+      },
       "context": {
         "urgency": "ROUTINE",
         "option_return_pct": -79.3,
@@ -4613,7 +4619,10 @@
       "mechanical_signal": "HOLD",
       "agent_signal": "HOLD",
       "override": false,
-      "outcome": null,
+      "outcome": {
+        "result": "WIN",
+        "pnl": 979.0
+      },
       "context": {
         "urgency": "ELEVATED",
         "option_return_pct": -26.0,
@@ -4628,7 +4637,10 @@
       "mechanical_signal": "TARGET_HIT",
       "agent_signal": "TARGET_HIT",
       "override": false,
-      "outcome": null,
+      "outcome": {
+        "result": "WIN",
+        "pnl": 979.0
+      },
       "context": {
         "urgency": "CRITICAL",
         "option_return_pct": 73.2,
@@ -4643,7 +4655,10 @@
       "mechanical_signal": "TARGET_HIT",
       "agent_signal": "TARGET_HIT",
       "override": false,
-      "outcome": null,
+      "outcome": {
+        "result": "WIN",
+        "pnl": 979.0
+      },
       "context": {
         "urgency": "CRITICAL",
         "option_return_pct": 73.2,
@@ -4658,7 +4673,10 @@
       "mechanical_signal": "TARGET_HIT",
       "agent_signal": "TARGET_HIT",
       "override": false,
-      "outcome": null,
+      "outcome": {
+        "result": "WIN",
+        "pnl": 979.0
+      },
       "context": {
         "urgency": "ROUTINE",
         "option_return_pct": 80.9,
