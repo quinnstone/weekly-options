@@ -1,0 +1,34 @@
+{
+  "positions": [
+    {
+      "ticker": "MSFT",
+      "direction": "put",
+      "strike": 460.0,
+      "entry_price": 458.57,
+      "current_price": 439.75,
+      "entry_premium": 10.3,
+      "current_option_price": null,
+      "current_delta": null,
+      "stock_move_pct": -4.1,
+      "option_return_pct": 80.9,
+      "days_held": 5,
+      "today_target_pct": 25,
+      "price_source": "delta_estimate",
+      "status": "TARGET_HIT",
+      "detail": "Up 81% \u2014 at or above 25% day-6 target. Consider taking profit."
+    }
+  ],
+  "alerts": [
+    "MSFT: TARGET HIT (81% vs 25% target)"
+  ],
+  "agent_analysis": "",
+  "summary": {
+    "total_positions": 1,
+    "avg_return_pct": 80.9,
+    "targets_hit": 1,
+    "stops_hit": 0,
+    "urgency": "ROUTINE",
+    "day": "Saturday",
+    "days_to_expiry": 0
+  }
+}
