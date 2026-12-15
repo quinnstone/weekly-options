@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-15",
+  "picks": [
+    {
+      "ticker": "BAC",
+      "direction": "put",
+      "selected_strike": null,
+      "selected_expiry": null,
+      "estimated_premium": null,
+      "composite_score": 70.7,
+      "direction_confidence": 0.522,
+      "scores": {
+        "momentum": 88.292620270916,
+        "mean_reversion": 75.0,
+        "regime_bias": 70.0,
+        "trend_persistence": 95.0,
+        "iv_mispricing": 50.0,
+        "flow_conviction": 40.0,
+        "event_risk": 60.0,
+        "liquidity": 50.67218,
+        "strike_efficiency": 65.0,
+        "theta_cost": 55.0
+      }
+    }
+  ],
+  "recorded_at": "2026-12-15T04:09:14.758311"
+}

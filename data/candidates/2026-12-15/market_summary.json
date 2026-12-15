@@ -1,0 +1,327 @@
+{
+  "vix": {
+    "current": 23.770000457763672,
+    "previous_close": 24.610000610351562,
+    "change": -0.84,
+    "change_pct": -3.41,
+    "trend_20d": "Date\n2026-11-18 00:00:00-06:00    24.559999\n2026-11-19 00:00:00-06:00    28.440001\n2026-11-20 00:00:00-06:00    35.889999\n2026-11-23 00:00:00-06:00    26.620001\n2026-11-24 00:00:00-06:00    26.360001\n2026-11-25 00:00:00-06:00    28.290001\n2026-11-26 00:00:00-06:00    26.799999\n2026-11-27 00:00:00-06:00    23.809999\n2026-11-30 00:00:00-06:00    21.959999\n2026-12-01 00:00:00-06:00    19.260000\n2026-12-02 00:00:00-06:00    18.379999\n2026-12-03 00:00:00-06:00    18.459999\n2026-12-04 00:00:00-06:00    21.670000\n2026-12-07 00:00:00-06:00    23.260000\n2026-12-08 00:00:00-06:00    21.830000\n2026-12-09 00:00:00-06:00    20.730000\n2026-12-10 00:00:00-06:00    26.230000\n2026-12-11 00:00:00-06:00    23.250000\n2026-12-14 00:00:00-06:00    24.610001\n2026-12-15 00:00:00-06:00    23.770000\nFreq: B, Name: Close, dtype: float64",
+    "sma_20": 24.21,
+    "trend_direction": "falling"
+  },
+  "vix_regime": {
+    "regime": "elevated",
+    "vix_level": 23.770000457763672,
+    "description": "Elevated volatility - wider strikes, larger premiums available",
+    "trend_direction": "falling"
+  },
+  "breadth": {
+    "spy_return_1d": -1.11,
+    "rsp_return_1d": -0.79,
+    "breadth_spread_1d": 0.32,
+    "spy_return_5d": -3.29,
+    "rsp_return_5d": -3.47,
+    "breadth_spread_5d": -0.18,
+    "breadth_signal": "neutral"
+  },
+  "yields": {
+    "yield_2y": 4.68,
+    "yield_10y": 4.97,
+    "spread_2s10s": 0.29,
+    "curve_signal": "normal"
+  },
+  "credit_spread": {
+    "hy_oas": 3.8,
+    "credit_state": "normal"
+  },
+  "financial_conditions": {
+    "nfci": -0.422,
+    "conditions_state": "normal"
+  },
+  "economic_events": [
+    {
+      "event": "FOMC",
+      "date": "",
+      "impact": "high",
+      "description": "Federal Reserve interest rate decision \u2014 dominates all markets"
+    },
+    {
+      "event": "CPI",
+      "date": "",
+      "impact": "high",
+      "description": "Consumer Price Index \u2014 major inflation indicator"
+    },
+    {
+      "event": "PPI",
+      "date": "",
+      "impact": "high",
+      "description": "Producer Price Index \u2014 inflation leading indicator"
+    },
+    {
+      "event": "NFP",
+      "date": "",
+      "impact": "high",
+      "description": "Non-Farm Payrolls (first Friday of month) \u2014 major jobs data"
+    },
+    {
+      "event": "PCE",
+      "date": "",
+      "impact": "high",
+      "description": "Personal Consumption Expenditures \u2014 Fed's preferred inflation gauge"
+    },
+    {
+      "event": "GDP",
+      "date": "",
+      "impact": "high",
+      "description": "Gross Domestic Product \u2014 quarterly economic growth"
+    },
+    {
+      "event": "JOLTS",
+      "date": "",
+      "impact": "high",
+      "description": "Job Openings \u2014 labor market health"
+    },
+    {
+      "event": "Retail Sales",
+      "date": "",
+      "impact": "high",
+      "description": "Consumer spending indicator"
+    },
+    {
+      "event": "Jobless Claims",
+      "date": "",
+      "impact": "high",
+      "description": "Weekly unemployment claims (every Thursday)"
+    }
+  ],
+  "has_high_impact_event": true,
+  "holding_window": {
+    "has_earnings_risk": false,
+    "has_fomc": false,
+    "has_cpi_nfp": false,
+    "high_impact_count": 0,
+    "events": [],
+    "risk_level": "low",
+    "event_days": []
+  },
+  "regime_persistence": {
+    "is_stable": false,
+    "transition_direction": "choppy",
+    "vix_5d_change_pct": 8.89,
+    "regime_days": 3,
+    "persistence_score": 0.3
+  },
+  "skew": {
+    "skew": 143.61,
+    "skew_sma20": 144.82,
+    "skew_state": "elevated",
+    "skew_vs_sma": -1.21
+  },
+  "market_put_call": {
+    "market_pc_ratio": 1.072,
+    "market_pc_state": "cautious",
+    "spy_call_volume": 629516,
+    "spy_put_volume": 674837
+  },
+  "vix_term_structure": {
+    "term_structure": "backwardation",
+    "near_term": "backwardation",
+    "far_term": "contango",
+    "vix9d": 25.270000457763672,
+    "vix": 23.770000457763672,
+    "vix3m": 25.059999465942383
+  },
+  "cot_positioning": {
+    "net_position": -47351,
+    "percentile": 74.5,
+    "signal": "long",
+    "trend": "unwinding",
+    "weeks_of_data": 52
+  },
+  "macro_surprise": {
+    "signal": "unavailable"
+  },
+  "cross_asset": {
+    "bonds_20y": {
+      "return_5d": 2.44,
+      "return_1d": 0.68,
+      "signal": "headwind"
+    },
+    "us_dollar": {
+      "return_5d": 1.17,
+      "return_1d": 0.43,
+      "signal": "headwind"
+    },
+    "crude_oil": {
+      "return_5d": -5.54,
+      "return_1d": 0.54,
+      "signal": "neutral"
+    },
+    "composite": "risk_off",
+    "headwinds": 3,
+    "tailwinds": 0
+  },
+  "sector_news": {
+    "Technology": [
+      {
+        "headline": "PODCAST: Israel October 7 inquiry, G20, AI hacks hit US agencies (Updated) - Reuters",
+        "source": "Reuters",
+        "sentiment": 0.0
+      },
+      {
+        "headline": "Google dives deeper into AI agents, while Disney welcomes TikTok videos",
+        "source": "CNBC",
+        "sentiment": 0.402
+      },
+      {
+        "headline": "Apple stock is not cheap. Why it's still worth it in a market looking for value",
+        "source": "CNBC",
+        "sentiment": 0.511
+      },
+      {
+        "headline": "What is P-256 \u2014 and why are banks, governments and Big Tech on high alert",
+        "source": "CNBC",
+        "sentiment": 0.296
+      },
+      {
+        "headline": "UK's Burnham to tell China's Xi it's time to act on cyberattacks, AI - Reuters",
+        "source": "Reuters",
+        "sentiment": 0.0
+      }
+    ],
+    "Financials": [
+      {
+        "headline": "Should you skip your employer's 401(k)? Here's what financial planners say",
+        "source": "CNBC",
+        "sentiment": 0.0
+      },
+      {
+        "headline": "Gold falls on dollar strength, higher energy prices stir hawkish Fed bets - Reuters",
+        "source": "Reuters",
+        "sentiment": 0.649
+      },
+      {
+        "headline": "What is P-256 \u2014 and why are banks, governments and Big Tech on high alert",
+        "source": "CNBC",
+        "sentiment": 0.296
+      },
+      {
+        "headline": "Fed's Musalem tells CNBC that interest rates need to rise - Reuters",
+        "source": "Reuters",
+        "sentiment": 0.459
+      },
+      {
+        "headline": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
+        "source": "CNBC",
+        "sentiment": 0.0
+      }
+    ],
+    "Energy": [
+      {
+        "headline": "Trump says US working on deal to send oil to China - Reuters",
+        "source": "Reuters",
+        "sentiment": 0.0
+      },
+      {
+        "headline": "Gold falls on dollar strength, higher energy prices stir hawkish Fed bets - Reuters",
+        "source": "Reuters",
+        "sentiment": 0.649
+      },
+      {
+        "headline": "Saudi Arabia cuts oil production sharply in November - Reuters",
+        "source": "Reuters",
+        "sentiment": -0.296
+      },
+      {
+        "headline": "QatarEnergy to cut gas supply to Petronet by a third in 2027 - Reuters",
+        "source": "Reuters",
+        "sentiment": -0.273
+      },
+      {
+        "headline": "COMMENTARY: Gulf oil exports stall as Iran expands tanker strike range - Reuters",
+        "source": "Reuters",
+        "sentiment": -0.226
+      }
+    ],
+    "Health Care": [
+      {
+        "headline": "Yemen's Houthis say Saudi strike on Hodeidah hospital kills seven people - Reuters",
+        "source": "Reuters",
+        "sentiment": -0.612
+      }
+    ],
+    "Industrials": [
+      {
+        "headline": "At G20 gathering, Trump says he will meet with leaders of France, Italy, Saudi defense minister - Reuters",
+        "source": "Reuters",
+        "sentiment": 0.128
+      },
+      {
+        "headline": "Trump says he may veto defense spending bill if it restricts military action in Iran - Reuters",
+        "source": "Reuters",
+        "sentiment": -0.202
+      },
+      {
+        "headline": "Azim Premji\u2019s family office bets on infrastructure assets to diversify portfolio",
+        "source": "Bloomberg",
+        "sentiment": 0.178
+      }
+    ],
+    "Communication Services": [
+      {
+        "headline": "UAE's etisalat to buy 25% of Iraqi telecoms firm iQ to boost regional connectivity - Reuters",
+        "source": "Reuters",
+        "sentiment": 0.402
+      }
+    ],
+    "Materials": [
+      {
+        "headline": "Gold falls on dollar strength, higher energy prices stir hawkish Fed bets - Reuters",
+        "source": "Reuters",
+        "sentiment": 0.649
+      },
+      {
+        "headline": "Should you add gold to your portfolio in 2027?",
+        "source": "CNBC",
+        "sentiment": 0.0
+      },
+      {
+        "headline": "AI is not making hedge funds better investors, but allowing them to cut back-office staff, Goldman finds",
+        "source": "CNBC",
+        "sentiment": -0.178
+      },
+      {
+        "headline": "Rio Tinto bets $4 billion on copper growth despite AI jitters",
+        "source": "CNBC",
+        "sentiment": 0.382
+      },
+      {
+        "headline": "Goldman Sachs expects BoE to hike rates this week; hold likely in 2027 - Reuters",
+        "source": "Reuters",
+        "sentiment": 0.0
+      }
+    ],
+    "macro": [
+      {
+        "headline": "Saudi-led coalition says it thwarts Houthi drone attack on Riyadh civilian site - Reuters",
+        "source": "Reuters",
+        "sentiment": -0.542
+      },
+      {
+        "headline": "India's inflation stays above tolerance band, backing RBI\u2019s steep rate hike - Reuters",
+        "source": "Reuters",
+        "sentiment": 0.318
+      },
+      {
+        "headline": "Kremlin awaits reaction from US on proposed fund for war-affected regions - Reuters",
+        "source": "Reuters",
+        "sentiment": 0.077
+      },
+      {
+        "headline": "EU to postpone lifting sanctions on Venezuela's Rodriguez at Spain's request, Kallas says - Reuters",
+        "source": "Reuters",
+        "sentiment": -0.226
+      }
+    ]
+  },
+  "timestamp": "2026-12-15T04:07:44.910007"
+}
