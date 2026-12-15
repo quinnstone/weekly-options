@@ -1,0 +1,16 @@
+[
+  {
+    "ticker": "BAC",
+    "direction": "put",
+    "strike": 45.0,
+    "original_premium": 1.02,
+    "original_price": 44.26,
+    "signal": "ADJUST",
+    "detail": "Delta shifted from 0.51 to 0.72 (price moved from $44.26 to $44.26). Consider re-selecting strike closer to current price.",
+    "current_price": 44.26,
+    "new_delta": 0.721,
+    "new_premium": null,
+    "gap_pct": null,
+    "timestamp": "2026-12-15T06:10:12.281733"
+  }
+]
