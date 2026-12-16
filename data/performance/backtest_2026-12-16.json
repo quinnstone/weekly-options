@@ -1,0 +1,450 @@
+{
+  "overall_accuracy": 0.5209,
+  "total_predictions": 2300,
+  "correct_predictions": 1198,
+  "per_signal": {
+    "momentum_5d": {
+      "times_active": 2298,
+      "times_neutral": 2,
+      "accuracy": 0.5191,
+      "bullish_calls": 1162,
+      "bullish_accuracy": 0.5069,
+      "bearish_calls": 1136,
+      "bearish_accuracy": 0.5317
+    },
+    "momentum_10d": {
+      "times_active": 2298,
+      "times_neutral": 2,
+      "accuracy": 0.5091,
+      "bullish_calls": 1165,
+      "bullish_accuracy": 0.497,
+      "bearish_calls": 1133,
+      "bearish_accuracy": 0.5216
+    },
+    "trend_adx": {
+      "times_active": 2083,
+      "times_neutral": 217,
+      "accuracy": 0.5194,
+      "bullish_calls": 991,
+      "bullish_accuracy": 0.5086,
+      "bearish_calls": 1092,
+      "bearish_accuracy": 0.5293
+    },
+    "sma_slope": {
+      "times_active": 2218,
+      "times_neutral": 82,
+      "accuracy": 0.5009,
+      "bullish_calls": 1129,
+      "bullish_accuracy": 0.4854,
+      "bearish_calls": 1089,
+      "bearish_accuracy": 0.517
+    },
+    "rsi": {
+      "times_active": 983,
+      "times_neutral": 1317,
+      "accuracy": 0.4954,
+      "bullish_calls": 453,
+      "bullish_accuracy": 0.4834,
+      "bearish_calls": 530,
+      "bearish_accuracy": 0.5057
+    },
+    "macd": {
+      "times_active": 2300,
+      "times_neutral": 0,
+      "accuracy": 0.4996,
+      "bullish_calls": 1098,
+      "bullish_accuracy": 0.4863,
+      "bearish_calls": 1202,
+      "bearish_accuracy": 0.5116
+    },
+    "sma20_position": {
+      "times_active": 2300,
+      "times_neutral": 0,
+      "accuracy": 0.5261,
+      "bullish_calls": 1137,
+      "bullish_accuracy": 0.5136,
+      "bearish_calls": 1163,
+      "bearish_accuracy": 0.5383
+    },
+    "bb": {
+      "times_active": 205,
+      "times_neutral": 2095,
+      "accuracy": 0.5317,
+      "bullish_calls": 82,
+      "bullish_accuracy": 0.5366,
+      "bearish_calls": 123,
+      "bearish_accuracy": 0.5285
+    },
+    "volume": {
+      "times_active": 135,
+      "times_neutral": 2165,
+      "accuracy": 0.563,
+      "bullish_calls": 73,
+      "bullish_accuracy": 0.589,
+      "bearish_calls": 62,
+      "bearish_accuracy": 0.5323
+    }
+  },
+  "by_regime": {
+    "low": {
+      "count": 600,
+      "accuracy": 0.5817,
+      "avg_return_pct": 0.057
+    },
+    "normal": {
+      "count": 1300,
+      "accuracy": 0.5154,
+      "avg_return_pct": -0.613
+    },
+    "elevated": {
+      "count": 200,
+      "accuracy": 0.525,
+      "avg_return_pct": -0.798
+    },
+    "high": {
+      "count": 100,
+      "accuracy": 0.38,
+      "avg_return_pct": -0.853
+    },
+    "extreme": {
+      "count": 100,
+      "accuracy": 0.36,
+      "avg_return_pct": 2.484
+    }
+  },
+  "by_confidence": {
+    "low": {
+      "count": 167,
+      "accuracy": 0.485
+    },
+    "medium": {
+      "count": 2133,
+      "accuracy": 0.5237
+    }
+  },
+  "signal_correlations": {
+    "momentum_5d": 0.0394,
+    "momentum_10d": 0.0172,
+    "trend_adx": 0.0367,
+    "sma_slope": -0.013,
+    "rsi": -0.0202,
+    "macd": 0.0144,
+    "sma20_position": 0.0456,
+    "bb": -0.0072,
+    "volume": 0.1212
+  },
+  "optimal_weights": {
+    "momentum_5d": 0.1251,
+    "momentum_10d": 0.0546,
+    "trend_adx": 0.1165,
+    "sma_slope": 0.0413,
+    "rsi": 0.0641,
+    "macd": 0.0457,
+    "sma20_position": 0.1448,
+    "bb": 0.0229,
+    "volume": 0.3849
+  },
+  "weekly_summary": [
+    {
+      "week": "2026-06-22",
+      "predictions": 100,
+      "correct": 54,
+      "accuracy": 0.54
+    },
+    {
+      "week": "2026-07-06",
+      "predictions": 100,
+      "correct": 29,
+      "accuracy": 0.29
+    },
+    {
+      "week": "2026-07-13",
+      "predictions": 100,
+      "correct": 59,
+      "accuracy": 0.59
+    },
+    {
+      "week": "2026-07-20",
+      "predictions": 100,
+      "correct": 45,
+      "accuracy": 0.45
+    },
+    {
+      "week": "2026-07-27",
+      "predictions": 100,
+      "correct": 52,
+      "accuracy": 0.52
+    },
+    {
+      "week": "2026-08-03",
+      "predictions": 100,
+      "correct": 45,
+      "accuracy": 0.45
+    },
+    {
+      "week": "2026-08-10",
+      "predictions": 100,
+      "correct": 59,
+      "accuracy": 0.59
+    },
+    {
+      "week": "2026-08-17",
+      "predictions": 100,
+      "correct": 53,
+      "accuracy": 0.53
+    },
+    {
+      "week": "2026-08-24",
+      "predictions": 100,
+      "correct": 35,
+      "accuracy": 0.35
+    },
+    {
+      "week": "2026-08-31",
+      "predictions": 100,
+      "correct": 44,
+      "accuracy": 0.44
+    },
+    {
+      "week": "2026-09-14",
+      "predictions": 100,
+      "correct": 56,
+      "accuracy": 0.56
+    },
+    {
+      "week": "2026-09-21",
+      "predictions": 100,
+      "correct": 67,
+      "accuracy": 0.67
+    },
+    {
+      "week": "2026-09-28",
+      "predictions": 100,
+      "correct": 62,
+      "accuracy": 0.62
+    },
+    {
+      "week": "2026-10-05",
+      "predictions": 100,
+      "correct": 48,
+      "accuracy": 0.48
+    },
+    {
+      "week": "2026-10-12",
+      "predictions": 100,
+      "correct": 64,
+      "accuracy": 0.64
+    },
+    {
+      "week": "2026-10-19",
+      "predictions": 100,
+      "correct": 63,
+      "accuracy": 0.63
+    },
+    {
+      "week": "2026-10-26",
+      "predictions": 100,
+      "correct": 68,
+      "accuracy": 0.68
+    },
+    {
+      "week": "2026-11-02",
+      "predictions": 100,
+      "correct": 56,
+      "accuracy": 0.56
+    },
+    {
+      "week": "2026-11-09",
+      "predictions": 100,
+      "correct": 38,
+      "accuracy": 0.38
+    },
+    {
+      "week": "2026-11-16",
+      "predictions": 100,
+      "correct": 60,
+      "accuracy": 0.6
+    },
+    {
+      "week": "2026-11-23",
+      "predictions": 100,
+      "correct": 36,
+      "accuracy": 0.36
+    },
+    {
+      "week": "2026-11-30",
+      "predictions": 100,
+      "correct": 54,
+      "accuracy": 0.54
+    },
+    {
+      "week": "2026-12-07",
+      "predictions": 100,
+      "correct": 51,
+      "accuracy": 0.51
+    }
+  ],
+  "contextual": {
+    "earnings_in_window": {
+      "with_earnings": {
+        "count": 16,
+        "accuracy": 0.375
+      },
+      "without_earnings": {
+        "count": 2284,
+        "accuracy": 0.5219
+      }
+    },
+    "macro_event": {
+      "with_event": null,
+      "without_event": {
+        "count": 2300,
+        "accuracy": 0.5209
+      },
+      "avg_abs_return_calm": 3.728
+    },
+    "by_yield_curve": {
+      "slightly_positive": {
+        "count": 1600,
+        "accuracy": 0.5312
+      },
+      "normal": {
+        "count": 700,
+        "accuracy": 0.4971
+      }
+    },
+    "by_credit_spread": {
+      "tight": {
+        "count": 1200,
+        "accuracy": 0.4983
+      },
+      "normal": {
+        "count": 1100,
+        "accuracy": 0.5455
+      }
+    },
+    "by_financial_conditions": {
+      "loose": {
+        "count": 1300,
+        "accuracy": 0.5077
+      },
+      "normal": {
+        "count": 1000,
+        "accuracy": 0.538
+      }
+    },
+    "signal_macro_interaction": {}
+  },
+  "walk_forward": {
+    "train_start": "2026-06-22",
+    "train_end": "2026-09-21",
+    "test_start": "2026-09-21",
+    "test_end": "2026-12-07",
+    "train_count": 1150,
+    "test_count": 1150,
+    "train_accuracy": 0.4913,
+    "test_accuracy": 0.5504,
+    "overfit_gap": -0.0591,
+    "train_signal_correlations": {
+      "momentum_5d": -0.0235,
+      "momentum_10d": -0.0013,
+      "trend_adx": -0.0001,
+      "sma_slope": -0.0334,
+      "rsi": 0.0684,
+      "macd": 0.0186,
+      "sma20_position": -0.0099,
+      "bb": 0.1439,
+      "volume": -0.1033
+    },
+    "test_signal_correlations": {
+      "momentum_5d": 0.1019,
+      "momentum_10d": 0.0174,
+      "trend_adx": 0.0493,
+      "sma_slope": -0.0216,
+      "rsi": -0.0603,
+      "macd": 0.01,
+      "sma20_position": 0.0834,
+      "bb": -0.0715,
+      "volume": 0.3181
+    },
+    "stable_signals": [
+      "sma_slope",
+      "macd"
+    ],
+    "unstable_signals": [
+      "momentum_5d",
+      "momentum_10d",
+      "trend_adx",
+      "rsi",
+      "sma20_position",
+      "bb",
+      "volume"
+    ]
+  },
+  "monte_carlo": {
+    "n_bootstraps": 10000,
+    "confidence_level": 0.95,
+    "mean_accuracy": 0.5209,
+    "std_accuracy": 0.0104,
+    "ci_lower": 0.5009,
+    "ci_upper": 0.5413
+  },
+  "simulated_options_pnl": {
+    "total_trades": 2300,
+    "wins": 503,
+    "losses": 1797,
+    "win_rate": 0.2187,
+    "avg_return_pct": -28.7,
+    "avg_winner_pct": 34.22,
+    "avg_loser_pct": -46.32,
+    "expected_return_pct": -28.7,
+    "profit_factor": 0.207,
+    "max_drawdown_pct": 66056.14,
+    "total_return_pct": -66016.14
+  },
+  "meta": {
+    "tickers_scanned": 103,
+    "tickers_failed": 0,
+    "lookback_weeks": 26,
+    "holding_period": "Mon->Fri (5 trading days)",
+    "run_date": "2026-12-16T16:27:52.044121",
+    "testable_signals": [
+      "momentum_5d",
+      "momentum_10d",
+      "trend_adx",
+      "sma_slope",
+      "rsi",
+      "macd",
+      "sma20_position",
+      "bb",
+      "volume"
+    ],
+    "context_features": [
+      "earnings_in_window",
+      "macro_event",
+      "yield_curve",
+      "credit_spread",
+      "financial_conditions"
+    ],
+    "untestable_signals": [
+      "pc_ratio",
+      "max_pain",
+      "iv_data",
+      "iv_rv_ratio",
+      "sentiment",
+      "flow",
+      "finviz_pre_market",
+      "analyst_rating",
+      "insider"
+    ],
+    "external_data": {
+      "fred_series": [
+        "T10Y2Y",
+        "BAMLH0A0HYM2",
+        "NFCI"
+      ],
+      "earnings_tickers": 1118,
+      "economic_event_dates": 0
+    }
+  }
+}
